@@ -1,0 +1,1026 @@
+Patient_ID,Age,Sex,Chest_Pain_Type,Resting_BP,Cholesterol,Fasting_Blood_Sugar,Resting_ECG,Max_Heart_Rate,Exercise_Angina,ST_Depression,ST_Slope,Num_Vessels,Thalassemia,Target
+PT0001,58,Female,Typical Angina,138,302,<=120 mg/dl,ST-T Abnormality,76,Yes,0.1,Flat,0,Fixed Defect,No Disease
+PT0002,52,Male,Atypical Angina,136,322,<=120 mg/dl,ST-T Abnormality,127,Yes,1.7,Downsloping,0,Reversible Defect,No Disease
+PT0003,59,Male,Typical Angina,104,199,<=120 mg/dl,ST-T Abnormality,146,No,0.5,Downsloping,0,Fixed Defect,No Disease
+PT0004,67,Male,Typical Angina,132,203,<=120 mg/dl,ST-T Abnormality,145,Yes,0.1,Downsloping,3,Fixed Defect,No Disease
+PT0005,51,Female,Typical Angina,126,239,<=120 mg/dl,ST-T Abnormality,145,No,1.1,Flat,3,Fixed Defect,No Disease
+PT0006,51,Male,Typical Angina,142,262,<=120 mg/dl,ST-T Abnormality,149,No,2.3,Flat,1,Reversible Defect,No Disease
+PT0007,68,Female,Atypical Angina,125,219,<=120 mg/dl,Normal,150,No,2.4,Upsloping,2,Fixed Defect,No Disease
+PT0008,60,Female,Atypical Angina,125,317,<=120 mg/dl,Normal,139,Yes,3.5,Downsloping,0,Reversible Defect,No Disease
+PT0009,49,Female,Typical Angina,143,269,>120 mg/dl,LV Hypertrophy,178,No,2.2,Downsloping,3,Reversible Defect,Heart Disease
+PT0010,58,Male,Typical Angina,136,249,<=120 mg/dl,Normal,122,No,0.0,Flat,0,Fixed Defect,No Disease
+PT0011,49,Male,Atypical Angina,136,172,<=120 mg/dl,Normal,132,Yes,0.5,Upsloping,0,Fixed Defect,No Disease
+PT0012,49,Male,Typical Angina,138,178,>120 mg/dl,ST-T Abnormality,202,No,1.9,Flat,0,Reversible Defect,No Disease
+PT0013,56,Male,Non-Anginal Pain,104,261,<=120 mg/dl,Normal,125,Yes,0.5,Downsloping,0,Reversible Defect,No Disease
+PT0014,36,Male,Non-Anginal Pain,143,136,<=120 mg/dl,ST-T Abnormality,117,Yes,1.0,Downsloping,1,Reversible Defect,No Disease
+PT0015,38,Male,Non-Anginal Pain,141,299,<=120 mg/dl,ST-T Abnormality,165,No,1.0,Downsloping,0,Fixed Defect,No Disease
+PT0016,48,Male,Non-Anginal Pain,113,238,<=120 mg/dl,Normal,101,Yes,0.5,Flat,3,Reversible Defect,No Disease
+PT0017,44,Male,Typical Angina,126,415,<=120 mg/dl,ST-T Abnormality,143,Yes,2.6,Downsloping,0,Fixed Defect,No Disease
+PT0018,56,Female,Non-Anginal Pain,130,367,<=120 mg/dl,Normal,198,Yes,0.8,Downsloping,0,Fixed Defect,No Disease
+PT0019,45,Male,Typical Angina,128,237,>120 mg/dl,Normal,113,No,0.7,Flat,0,Reversible Defect,No Disease
+PT0020,41,Male,Typical Angina,136,241,<=120 mg/dl,ST-T Abnormality,103,Yes,6.2,Downsloping,1,Fixed Defect,No Disease
+PT0021,67,Male,Non-Anginal Pain,155,298,<=120 mg/dl,ST-T Abnormality,114,No,0.7,Flat,2,Reversible Defect,No Disease
+PT0022,51,Male,Typical Angina,149,335,<=120 mg/dl,ST-T Abnormality,169,No,0.2,Flat,0,Fixed Defect,No Disease
+PT0023,54,Male,Non-Anginal Pain,108,161,<=120 mg/dl,Normal,174,Yes,0.8,Downsloping,1,Reversible Defect,No Disease
+PT0024,41,Male,Non-Anginal Pain,141,154,<=120 mg/dl,ST-T Abnormality,137,No,1.9,Flat,0,Fixed Defect,No Disease
+PT0025,49,Male,Non-Anginal Pain,153,214,<=120 mg/dl,Normal,164,No,1.6,Downsloping,1,Fixed Defect,No Disease
+PT0026,54,Male,Non-Anginal Pain,137,277,<=120 mg/dl,ST-T Abnormality,180,Yes,1.7,Downsloping,3,Reversible Defect,Heart Disease
+PT0027,43,Female,Typical Angina,149,272,<=120 mg/dl,Normal,190,Yes,1.4,Flat,0,Normal,No Disease
+PT0028,57,Male,Typical Angina,165,302,>120 mg/dl,ST-T Abnormality,143,No,0.3,Downsloping,2,Fixed Defect,Heart Disease
+PT0029,48,Male,Atypical Angina,148,184,>120 mg/dl,Normal,96,Yes,2.2,Flat,0,Reversible Defect,No Disease
+PT0030,51,Female,Typical Angina,135,126,<=120 mg/dl,Normal,130,Yes,2.5,Flat,0,Fixed Defect,No Disease
+PT0031,48,Male,Atypical Angina,148,291,<=120 mg/dl,Normal,139,No,0.2,Flat,3,Reversible Defect,No Disease
+PT0032,70,Male,Non-Anginal Pain,133,203,<=120 mg/dl,ST-T Abnormality,143,Yes,0.2,Flat,0,Fixed Defect,Heart Disease
+PT0033,53,Male,Non-Anginal Pain,131,142,>120 mg/dl,ST-T Abnormality,144,No,4.1,Flat,0,Fixed Defect,No Disease
+PT0034,44,Female,Typical Angina,125,254,<=120 mg/dl,ST-T Abnormality,174,No,2.2,Flat,0,Reversible Defect,No Disease
+PT0035,61,Male,Typical Angina,157,288,<=120 mg/dl,Normal,178,No,2.5,Flat,0,Reversible Defect,No Disease
+PT0036,43,Male,Typical Angina,117,240,<=120 mg/dl,Normal,145,No,2.4,Flat,2,Fixed Defect,No Disease
+PT0037,55,Female,Typical Angina,157,223,<=120 mg/dl,Normal,174,No,0.9,Downsloping,1,Fixed Defect,No Disease
+PT0038,36,Female,Non-Anginal Pain,139,238,<=120 mg/dl,ST-T Abnormality,157,Yes,1.1,Flat,2,Reversible Defect,No Disease
+PT0039,42,Male,Typical Angina,107,227,<=120 mg/dl,Normal,150,Yes,0.9,Downsloping,0,Fixed Defect,No Disease
+PT0040,55,Female,Typical Angina,137,176,<=120 mg/dl,ST-T Abnormality,169,No,0.1,Downsloping,0,Fixed Defect,No Disease
+PT0041,60,Male,Typical Angina,95,209,<=120 mg/dl,ST-T Abnormality,150,Yes,1.5,Downsloping,0,Fixed Defect,No Disease
+PT0042,55,Male,Non-Anginal Pain,141,274,<=120 mg/dl,ST-T Abnormality,196,No,0.8,Flat,0,Fixed Defect,No Disease
+PT0043,52,Female,Non-Anginal Pain,146,263,<=120 mg/dl,ST-T Abnormality,115,No,1.1,Downsloping,4,Fixed Defect,No Disease
+PT0044,51,Male,Typical Angina,120,255,>120 mg/dl,ST-T Abnormality,137,Yes,0.8,Downsloping,1,Fixed Defect,No Disease
+PT0045,40,Male,Typical Angina,133,195,<=120 mg/dl,ST-T Abnormality,146,No,0.7,Downsloping,0,Fixed Defect,No Disease
+PT0046,47,Male,Typical Angina,164,237,>120 mg/dl,Normal,159,No,0.2,Flat,2,Normal,No Disease
+PT0047,49,Male,Typical Angina,122,133,<=120 mg/dl,ST-T Abnormality,178,Yes,0.4,Flat,1,Fixed Defect,No Disease
+PT0048,63,Male,Non-Anginal Pain,112,256,<=120 mg/dl,Normal,148,No,0.2,Downsloping,0,Reversible Defect,Heart Disease
+PT0049,57,Female,Atypical Angina,156,321,<=120 mg/dl,Normal,116,Yes,0.2,Upsloping,2,Fixed Defect,No Disease
+PT0050,38,Male,Typical Angina,164,170,<=120 mg/dl,Normal,168,No,4.0,Flat,0,Reversible Defect,No Disease
+PT0051,56,Male,Typical Angina,131,216,<=120 mg/dl,Normal,166,No,0.2,Flat,0,Reversible Defect,No Disease
+PT0052,50,Female,Asymptomatic,148,264,<=120 mg/dl,Normal,104,No,0.3,Downsloping,0,Unknown,No Disease
+PT0053,47,Male,Typical Angina,153,312,<=120 mg/dl,Normal,148,No,1.0,Downsloping,0,Fixed Defect,No Disease
+PT0054,59,Male,Non-Anginal Pain,118,223,<=120 mg/dl,ST-T Abnormality,112,No,1.0,Flat,0,Fixed Defect,No Disease
+PT0055,63,Male,Typical Angina,122,211,<=120 mg/dl,Normal,133,No,0.2,Downsloping,0,Reversible Defect,No Disease
+PT0056,62,Female,Atypical Angina,151,144,>120 mg/dl,ST-T Abnormality,128,Yes,1.7,Flat,0,Reversible Defect,No Disease
+PT0057,46,Male,Typical Angina,159,252,<=120 mg/dl,Normal,167,Yes,1.7,Flat,1,Fixed Defect,No Disease
+PT0058,51,Male,Atypical Angina,140,353,>120 mg/dl,ST-T Abnormality,151,No,0.3,Downsloping,4,Reversible Defect,Heart Disease
+PT0059,56,Female,Asymptomatic,116,261,<=120 mg/dl,ST-T Abnormality,119,No,0.4,Downsloping,1,Fixed Defect,No Disease
+PT0060,62,Female,Typical Angina,164,245,<=120 mg/dl,ST-T Abnormality,169,No,3.1,Downsloping,0,Fixed Defect,No Disease
+PT0061,49,Female,Typical Angina,121,263,<=120 mg/dl,ST-T Abnormality,116,Yes,1.9,Flat,0,Reversible Defect,No Disease
+PT0062,52,Male,Typical Angina,125,246,<=120 mg/dl,Normal,156,Yes,1.3,Downsloping,0,Fixed Defect,No Disease
+PT0063,44,Male,Typical Angina,136,204,<=120 mg/dl,ST-T Abnormality,130,No,0.1,Flat,0,Fixed Defect,No Disease
+PT0064,43,Male,Typical Angina,157,289,<=120 mg/dl,Normal,140,Yes,0.6,Flat,0,Fixed Defect,No Disease
+PT0065,61,Male,Typical Angina,145,258,<=120 mg/dl,Normal,160,No,0.9,Flat,1,Reversible Defect,No Disease
+PT0066,66,Female,Non-Anginal Pain,138,247,<=120 mg/dl,ST-T Abnormality,160,No,0.2,Downsloping,1,Fixed Defect,No Disease
+PT0067,53,Male,Typical Angina,138,196,<=120 mg/dl,Normal,179,No,0.7,Downsloping,1,Reversible Defect,No Disease
+PT0068,63,Male,Typical Angina,131,314,<=120 mg/dl,ST-T Abnormality,147,No,1.0,Flat,0,Fixed Defect,No Disease
+PT0069,57,Female,Non-Anginal Pain,140,281,<=120 mg/dl,ST-T Abnormality,156,No,0.4,Upsloping,0,Fixed Defect,No Disease
+PT0070,48,Female,Typical Angina,94,218,<=120 mg/dl,Normal,138,No,1.7,Downsloping,1,Reversible Defect,No Disease
+PT0071,57,Female,Asymptomatic,125,299,<=120 mg/dl,Normal,153,Yes,2.0,Flat,0,Fixed Defect,No Disease
+PT0072,67,Male,Typical Angina,135,221,<=120 mg/dl,Normal,159,No,0.4,Downsloping,0,Reversible Defect,No Disease
+PT0073,53,Male,Non-Anginal Pain,111,206,<=120 mg/dl,ST-T Abnormality,146,No,2.0,Upsloping,0,Fixed Defect,No Disease
+PT0074,68,Male,Atypical Angina,137,207,<=120 mg/dl,ST-T Abnormality,107,No,0.1,Flat,0,Normal,No Disease
+PT0075,30,Male,Non-Anginal Pain,127,154,<=120 mg/dl,Normal,156,No,2.0,Downsloping,0,Fixed Defect,No Disease
+PT0076,61,Male,Asymptomatic,160,271,<=120 mg/dl,Normal,157,No,0.2,Flat,2,Reversible Defect,No Disease
+PT0077,54,Male,Typical Angina,157,151,>120 mg/dl,ST-T Abnormality,133,No,0.1,Flat,2,Fixed Defect,No Disease
+PT0078,51,Male,Asymptomatic,123,183,<=120 mg/dl,ST-T Abnormality,119,No,1.1,Flat,0,Reversible Defect,Heart Disease
+PT0079,54,Female,Typical Angina,128,139,<=120 mg/dl,Normal,182,No,0.7,Downsloping,0,Fixed Defect,No Disease
+PT0080,36,Female,Typical Angina,129,242,<=120 mg/dl,Normal,160,No,2.6,Downsloping,1,Fixed Defect,No Disease
+PT0081,52,Female,Typical Angina,123,239,<=120 mg/dl,ST-T Abnormality,143,No,0.5,Flat,0,Fixed Defect,No Disease
+PT0082,57,Female,Atypical Angina,134,230,<=120 mg/dl,Normal,122,Yes,0.4,Flat,0,Reversible Defect,No Disease
+PT0083,67,Male,Typical Angina,118,192,<=120 mg/dl,Normal,130,Yes,0.8,Downsloping,0,Reversible Defect,No Disease
+PT0084,49,Male,Atypical Angina,111,186,<=120 mg/dl,ST-T Abnormality,178,No,0.7,Flat,0,Reversible Defect,No Disease
+PT0085,46,Female,Atypical Angina,141,271,<=120 mg/dl,ST-T Abnormality,152,No,0.5,Downsloping,2,Normal,No Disease
+PT0086,49,Female,Non-Anginal Pain,141,218,<=120 mg/dl,Normal,136,No,1.3,Upsloping,2,Fixed Defect,No Disease
+PT0087,62,Male,Non-Anginal Pain,117,263,<=120 mg/dl,Normal,160,No,1.6,Flat,0,Fixed Defect,No Disease
+PT0088,56,Male,Typical Angina,146,200,>120 mg/dl,Normal,130,No,2.1,Downsloping,0,Reversible Defect,No Disease
+PT0089,49,Female,Typical Angina,120,256,<=120 mg/dl,Normal,183,No,4.0,Flat,0,Fixed Defect,No Disease
+PT0090,58,Male,Typical Angina,135,314,<=120 mg/dl,ST-T Abnormality,180,No,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0091,54,Female,Typical Angina,144,277,<=120 mg/dl,Normal,138,Yes,1.4,Upsloping,4,Fixed Defect,No Disease
+PT0092,62,Female,Typical Angina,130,225,<=120 mg/dl,ST-T Abnormality,134,No,0.6,Flat,1,Fixed Defect,No Disease
+PT0093,47,Male,Typical Angina,138,260,<=120 mg/dl,ST-T Abnormality,88,No,1.2,Downsloping,0,Fixed Defect,No Disease
+PT0094,51,Male,Typical Angina,122,234,<=120 mg/dl,Normal,114,No,0.7,Flat,1,Reversible Defect,No Disease
+PT0095,50,Female,Asymptomatic,127,247,<=120 mg/dl,Normal,118,Yes,5.6,Downsloping,2,Fixed Defect,No Disease
+PT0096,40,Male,Atypical Angina,127,230,<=120 mg/dl,ST-T Abnormality,152,Yes,1.4,Flat,2,Reversible Defect,No Disease
+PT0097,56,Male,Typical Angina,118,238,<=120 mg/dl,ST-T Abnormality,141,No,3.4,Downsloping,0,Reversible Defect,No Disease
+PT0098,56,Male,Atypical Angina,127,258,<=120 mg/dl,ST-T Abnormality,118,Yes,2.0,Downsloping,0,Fixed Defect,No Disease
+PT0099,54,Male,Typical Angina,104,195,<=120 mg/dl,Normal,142,No,2.6,Flat,1,Fixed Defect,No Disease
+PT0100,51,Male,Typical Angina,122,194,<=120 mg/dl,ST-T Abnormality,160,Yes,1.9,Downsloping,0,Fixed Defect,No Disease
+PT0101,41,Male,Atypical Angina,126,174,<=120 mg/dl,ST-T Abnormality,161,Yes,0.7,Downsloping,3,Reversible Defect,No Disease
+PT0102,50,Male,Atypical Angina,126,163,<=120 mg/dl,ST-T Abnormality,105,No,0.3,Flat,1,Fixed Defect,No Disease
+PT0103,50,Female,Typical Angina,126,183,<=120 mg/dl,Normal,146,Yes,0.5,Downsloping,3,Fixed Defect,No Disease
+PT0104,46,Female,Asymptomatic,129,255,>120 mg/dl,ST-T Abnormality,117,No,0.0,Downsloping,0,Fixed Defect,No Disease
+PT0105,52,Female,Non-Anginal Pain,139,200,<=120 mg/dl,ST-T Abnormality,169,No,0.8,Flat,2,Fixed Defect,Heart Disease
+PT0106,57,Male,Atypical Angina,145,273,>120 mg/dl,Normal,167,No,0.8,Flat,0,Fixed Defect,No Disease
+PT0107,70,Female,Atypical Angina,119,248,<=120 mg/dl,Normal,128,Yes,0.8,Flat,3,Fixed Defect,Heart Disease
+PT0108,55,Male,Atypical Angina,110,144,<=120 mg/dl,Normal,131,No,4.0,Flat,0,Reversible Defect,No Disease
+PT0109,56,Male,Typical Angina,113,281,<=120 mg/dl,Normal,138,No,2.7,Downsloping,0,Reversible Defect,No Disease
+PT0110,53,Female,Typical Angina,122,289,>120 mg/dl,Normal,97,Yes,0.2,Flat,2,Fixed Defect,No Disease
+PT0111,36,Male,Typical Angina,125,195,<=120 mg/dl,ST-T Abnormality,156,No,0.5,Downsloping,0,Fixed Defect,No Disease
+PT0112,53,Male,Atypical Angina,117,268,<=120 mg/dl,Normal,142,No,0.6,Flat,0,Reversible Defect,No Disease
+PT0113,54,Male,Atypical Angina,108,202,<=120 mg/dl,Normal,171,No,0.5,Flat,3,Normal,No Disease
+PT0114,76,Female,Typical Angina,123,252,<=120 mg/dl,ST-T Abnormality,123,No,1.8,Downsloping,0,Reversible Defect,No Disease
+PT0115,52,Male,Asymptomatic,134,181,<=120 mg/dl,Normal,134,No,0.8,Downsloping,1,Fixed Defect,No Disease
+PT0116,56,Male,Non-Anginal Pain,141,153,>120 mg/dl,Normal,114,No,0.9,Downsloping,0,Reversible Defect,No Disease
+PT0117,53,Male,Non-Anginal Pain,121,227,>120 mg/dl,ST-T Abnormality,125,Yes,2.1,Upsloping,2,Fixed Defect,No Disease
+PT0118,43,Male,Atypical Angina,123,240,<=120 mg/dl,ST-T Abnormality,121,Yes,1.8,Flat,1,Fixed Defect,No Disease
+PT0119,64,Male,Non-Anginal Pain,115,226,>120 mg/dl,ST-T Abnormality,171,No,0.2,Flat,0,Reversible Defect,No Disease
+PT0120,60,Male,Typical Angina,130,185,<=120 mg/dl,ST-T Abnormality,132,No,1.4,Downsloping,0,Fixed Defect,No Disease
+PT0121,61,Male,Non-Anginal Pain,116,226,<=120 mg/dl,Normal,151,No,0.6,Flat,1,Fixed Defect,No Disease
+PT0122,45,Male,Typical Angina,140,261,<=120 mg/dl,ST-T Abnormality,140,No,0.4,Downsloping,0,Fixed Defect,No Disease
+PT0123,66,Female,Non-Anginal Pain,100,244,<=120 mg/dl,Normal,119,No,0.1,Downsloping,0,Reversible Defect,No Disease
+PT0124,41,Male,Typical Angina,124,256,>120 mg/dl,ST-T Abnormality,145,No,0.7,Flat,1,Fixed Defect,No Disease
+PT0125,59,Male,Non-Anginal Pain,136,212,<=120 mg/dl,Normal,162,Yes,0.5,Downsloping,0,Reversible Defect,No Disease
+PT0126,73,Male,Asymptomatic,134,307,<=120 mg/dl,ST-T Abnormality,121,No,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0127,45,Female,Typical Angina,176,185,<=120 mg/dl,ST-T Abnormality,167,No,1.3,Downsloping,1,Fixed Defect,No Disease
+PT0128,48,Male,Typical Angina,136,272,<=120 mg/dl,ST-T Abnormality,129,Yes,1.6,Flat,0,Reversible Defect,No Disease
+PT0129,54,Male,Asymptomatic,113,308,<=120 mg/dl,Normal,137,No,0.3,Flat,0,Fixed Defect,No Disease
+PT0130,49,Male,Atypical Angina,129,272,>120 mg/dl,Normal,161,No,0.1,Flat,0,Fixed Defect,No Disease
+PT0131,40,Female,Non-Anginal Pain,100,236,<=120 mg/dl,ST-T Abnormality,133,Yes,2.1,Upsloping,1,Normal,No Disease
+PT0132,54,Male,Atypical Angina,129,219,<=120 mg/dl,ST-T Abnormality,149,No,0.0,Downsloping,1,Fixed Defect,No Disease
+PT0133,44,Male,Typical Angina,116,300,<=120 mg/dl,Normal,141,Yes,3.0,Downsloping,1,Fixed Defect,No Disease
+PT0134,58,Female,Typical Angina,146,173,<=120 mg/dl,ST-T Abnormality,151,No,1.1,Flat,0,Fixed Defect,No Disease
+PT0135,45,Male,Typical Angina,121,196,<=120 mg/dl,ST-T Abnormality,94,Yes,0.4,Downsloping,0,Fixed Defect,No Disease
+PT0136,67,Male,Non-Anginal Pain,129,226,<=120 mg/dl,Normal,106,Yes,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0137,46,Male,Typical Angina,120,311,<=120 mg/dl,ST-T Abnormality,163,Yes,0.0,Flat,0,Fixed Defect,No Disease
+PT0138,51,Male,Atypical Angina,160,266,<=120 mg/dl,ST-T Abnormality,172,Yes,0.3,Flat,3,Fixed Defect,No Disease
+PT0139,61,Male,Atypical Angina,125,196,<=120 mg/dl,Normal,128,No,0.2,Downsloping,0,Reversible Defect,No Disease
+PT0140,42,Male,Atypical Angina,162,230,<=120 mg/dl,Normal,143,No,1.0,Downsloping,0,Reversible Defect,No Disease
+PT0141,56,Male,Non-Anginal Pain,144,215,<=120 mg/dl,ST-T Abnormality,155,No,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0142,65,Male,Asymptomatic,139,210,<=120 mg/dl,ST-T Abnormality,164,Yes,0.8,Upsloping,1,Normal,No Disease
+PT0143,39,Male,Typical Angina,137,297,<=120 mg/dl,Normal,102,Yes,1.0,Flat,1,Reversible Defect,No Disease
+PT0144,55,Male,Non-Anginal Pain,137,175,>120 mg/dl,ST-T Abnormality,128,No,0.4,Upsloping,1,Fixed Defect,No Disease
+PT0145,56,Male,Non-Anginal Pain,98,330,<=120 mg/dl,ST-T Abnormality,141,Yes,0.0,Downsloping,2,Fixed Defect,No Disease
+PT0146,61,Male,Atypical Angina,126,290,<=120 mg/dl,ST-T Abnormality,165,Yes,0.0,Downsloping,0,Reversible Defect,Heart Disease
+PT0147,42,Male,Asymptomatic,145,303,<=120 mg/dl,Normal,202,Yes,0.0,Flat,0,Fixed Defect,No Disease
+PT0148,42,Male,Typical Angina,130,222,<=120 mg/dl,ST-T Abnormality,143,Yes,1.5,Downsloping,0,Fixed Defect,No Disease
+PT0149,58,Male,Typical Angina,107,239,<=120 mg/dl,Normal,116,No,0.4,Downsloping,1,Reversible Defect,No Disease
+PT0150,56,Female,Non-Anginal Pain,130,172,>120 mg/dl,Normal,158,No,1.8,Downsloping,1,Reversible Defect,No Disease
+PT0151,56,Male,Typical Angina,159,219,<=120 mg/dl,Normal,179,No,0.6,Downsloping,0,Fixed Defect,No Disease
+PT0152,57,Female,Non-Anginal Pain,152,272,<=120 mg/dl,Normal,151,No,0.7,Flat,1,Fixed Defect,No Disease
+PT0153,47,Male,Non-Anginal Pain,129,314,<=120 mg/dl,ST-T Abnormality,128,No,0.8,Downsloping,1,Fixed Defect,No Disease
+PT0154,56,Male,Typical Angina,147,189,<=120 mg/dl,Normal,171,Yes,1.4,Flat,2,Reversible Defect,No Disease
+PT0155,56,Male,Non-Anginal Pain,124,227,<=120 mg/dl,ST-T Abnormality,164,Yes,0.4,Flat,1,Fixed Defect,No Disease
+PT0156,47,Male,Typical Angina,102,239,>120 mg/dl,Normal,125,No,0.1,Downsloping,1,Normal,No Disease
+PT0157,70,Male,Atypical Angina,115,174,<=120 mg/dl,Normal,157,No,0.9,Downsloping,0,Reversible Defect,No Disease
+PT0158,58,Male,Atypical Angina,157,277,<=120 mg/dl,LV Hypertrophy,171,No,0.4,Flat,1,Fixed Defect,No Disease
+PT0159,43,Female,Asymptomatic,126,209,<=120 mg/dl,ST-T Abnormality,176,No,0.6,Downsloping,2,Unknown,No Disease
+PT0160,59,Male,Typical Angina,126,236,<=120 mg/dl,Normal,147,No,1.1,Downsloping,0,Fixed Defect,No Disease
+PT0161,45,Female,Atypical Angina,125,223,<=120 mg/dl,ST-T Abnormality,140,No,0.7,Downsloping,1,Fixed Defect,No Disease
+PT0162,61,Female,Non-Anginal Pain,163,205,<=120 mg/dl,Normal,177,No,1.1,Flat,1,Fixed Defect,No Disease
+PT0163,64,Male,Non-Anginal Pain,158,246,<=120 mg/dl,Normal,121,No,0.9,Downsloping,0,Reversible Defect,No Disease
+PT0164,46,Male,Non-Anginal Pain,168,235,<=120 mg/dl,ST-T Abnormality,159,No,1.5,Flat,1,Reversible Defect,No Disease
+PT0165,62,Male,Typical Angina,128,227,<=120 mg/dl,ST-T Abnormality,117,No,1.3,Flat,0,Fixed Defect,No Disease
+PT0166,57,Male,Typical Angina,136,209,<=120 mg/dl,Normal,173,No,0.8,Flat,3,Fixed Defect,No Disease
+PT0167,61,Male,Typical Angina,105,263,<=120 mg/dl,ST-T Abnormality,143,No,1.2,Flat,2,Fixed Defect,No Disease
+PT0168,71,Male,Non-Anginal Pain,156,332,<=120 mg/dl,ST-T Abnormality,178,No,2.3,Downsloping,0,Fixed Defect,No Disease
+PT0169,51,Male,Typical Angina,111,254,<=120 mg/dl,Normal,160,Yes,0.6,Downsloping,0,Normal,No Disease
+PT0170,47,Male,Typical Angina,134,298,<=120 mg/dl,ST-T Abnormality,120,No,0.6,Downsloping,1,Reversible Defect,No Disease
+PT0171,45,Female,Asymptomatic,112,174,<=120 mg/dl,ST-T Abnormality,181,No,1.6,Flat,0,Fixed Defect,No Disease
+PT0172,46,Male,Typical Angina,120,255,<=120 mg/dl,ST-T Abnormality,184,Yes,1.0,Downsloping,0,Fixed Defect,No Disease
+PT0173,53,Male,Asymptomatic,116,189,<=120 mg/dl,Normal,169,No,0.1,Downsloping,0,Fixed Defect,No Disease
+PT0174,57,Male,Non-Anginal Pain,120,170,>120 mg/dl,ST-T Abnormality,131,Yes,2.4,Downsloping,0,Fixed Defect,No Disease
+PT0175,56,Male,Non-Anginal Pain,121,208,<=120 mg/dl,Normal,141,No,0.0,Downsloping,0,Normal,No Disease
+PT0176,61,Male,Typical Angina,121,308,<=120 mg/dl,ST-T Abnormality,152,No,1.5,Downsloping,2,Fixed Defect,No Disease
+PT0177,54,Male,Typical Angina,145,296,<=120 mg/dl,ST-T Abnormality,132,No,1.6,Downsloping,2,Fixed Defect,No Disease
+PT0178,67,Male,Non-Anginal Pain,112,259,<=120 mg/dl,Normal,187,No,3.4,Downsloping,1,Reversible Defect,No Disease
+PT0179,51,Male,Non-Anginal Pain,134,167,<=120 mg/dl,ST-T Abnormality,152,No,0.1,Flat,2,Fixed Defect,No Disease
+PT0180,77,Male,Non-Anginal Pain,151,236,<=120 mg/dl,ST-T Abnormality,86,No,1.0,Downsloping,0,Fixed Defect,No Disease
+PT0181,59,Male,Typical Angina,122,262,<=120 mg/dl,ST-T Abnormality,156,No,0.6,Flat,0,Fixed Defect,No Disease
+PT0182,46,Female,Non-Anginal Pain,118,256,<=120 mg/dl,Normal,140,No,0.4,Flat,0,Reversible Defect,No Disease
+PT0183,44,Female,Non-Anginal Pain,127,151,<=120 mg/dl,Normal,147,No,0.1,Downsloping,1,Fixed Defect,No Disease
+PT0184,58,Female,Non-Anginal Pain,151,200,<=120 mg/dl,ST-T Abnormality,140,Yes,0.9,Flat,3,Fixed Defect,No Disease
+PT0185,51,Male,Non-Anginal Pain,134,243,<=120 mg/dl,Normal,167,No,0.7,Downsloping,1,Fixed Defect,No Disease
+PT0186,60,Male,Non-Anginal Pain,121,274,<=120 mg/dl,ST-T Abnormality,174,No,0.1,Flat,2,Reversible Defect,No Disease
+PT0187,58,Female,Atypical Angina,139,132,<=120 mg/dl,Normal,155,No,1.0,Upsloping,1,Fixed Defect,No Disease
+PT0188,53,Male,Typical Angina,112,238,<=120 mg/dl,Normal,141,Yes,1.5,Flat,0,Fixed Defect,No Disease
+PT0189,46,Female,Atypical Angina,142,254,<=120 mg/dl,Normal,148,No,1.6,Flat,0,Normal,No Disease
+PT0190,40,Male,Typical Angina,137,291,>120 mg/dl,Normal,149,No,2.6,Downsloping,0,Normal,No Disease
+PT0191,49,Male,Typical Angina,125,283,<=120 mg/dl,ST-T Abnormality,130,No,0.6,Flat,0,Fixed Defect,No Disease
+PT0192,61,Female,Typical Angina,116,277,<=120 mg/dl,Normal,162,No,3.4,Flat,1,Fixed Defect,No Disease
+PT0193,55,Male,Typical Angina,115,205,<=120 mg/dl,Normal,159,Yes,2.2,Flat,0,Reversible Defect,No Disease
+PT0194,42,Female,Typical Angina,140,147,<=120 mg/dl,Normal,184,Yes,0.4,Flat,0,Fixed Defect,No Disease
+PT0195,55,Female,Typical Angina,151,226,<=120 mg/dl,ST-T Abnormality,177,No,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0196,57,Female,Non-Anginal Pain,120,299,<=120 mg/dl,Normal,133,No,0.6,Flat,0,Fixed Defect,No Disease
+PT0197,46,Male,Asymptomatic,138,319,<=120 mg/dl,ST-T Abnormality,167,Yes,0.6,Downsloping,0,Fixed Defect,No Disease
+PT0198,55,Male,Typical Angina,95,283,<=120 mg/dl,ST-T Abnormality,127,No,0.9,Downsloping,0,Normal,No Disease
+PT0199,54,Female,Asymptomatic,121,269,<=120 mg/dl,ST-T Abnormality,165,Yes,1.0,Downsloping,0,Reversible Defect,No Disease
+PT0200,43,Male,Atypical Angina,130,266,>120 mg/dl,ST-T Abnormality,137,Yes,1.5,Downsloping,2,Reversible Defect,No Disease
+PT0201,57,Male,Typical Angina,115,218,<=120 mg/dl,ST-T Abnormality,125,No,0.8,Flat,0,Fixed Defect,No Disease
+PT0202,59,Female,Typical Angina,115,240,<=120 mg/dl,ST-T Abnormality,155,Yes,0.1,Flat,1,Fixed Defect,No Disease
+PT0203,63,Male,Atypical Angina,119,333,<=120 mg/dl,Normal,87,No,2.1,Downsloping,2,Fixed Defect,No Disease
+PT0204,63,Female,Non-Anginal Pain,135,197,<=120 mg/dl,Normal,108,Yes,0.4,Downsloping,2,Reversible Defect,Heart Disease
+PT0205,41,Female,Non-Anginal Pain,127,330,<=120 mg/dl,Normal,144,No,3.9,Downsloping,2,Reversible Defect,No Disease
+PT0206,45,Male,Typical Angina,94,230,<=120 mg/dl,ST-T Abnormality,150,No,0.1,Downsloping,0,Reversible Defect,No Disease
+PT0207,58,Female,Typical Angina,94,315,<=120 mg/dl,ST-T Abnormality,140,No,3.5,Flat,0,Reversible Defect,No Disease
+PT0208,58,Male,Typical Angina,120,173,<=120 mg/dl,ST-T Abnormality,112,Yes,0.1,Upsloping,0,Fixed Defect,No Disease
+PT0209,58,Male,Typical Angina,138,277,>120 mg/dl,Normal,130,No,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0210,77,Female,Typical Angina,94,208,<=120 mg/dl,ST-T Abnormality,157,No,0.1,Downsloping,2,Reversible Defect,No Disease
+PT0211,59,Male,Typical Angina,122,173,<=120 mg/dl,Normal,162,No,1.3,Flat,1,Fixed Defect,No Disease
+PT0212,64,Female,Non-Anginal Pain,122,258,>120 mg/dl,Normal,148,No,2.1,Downsloping,0,Fixed Defect,No Disease
+PT0213,62,Male,Asymptomatic,154,299,<=120 mg/dl,Normal,175,No,0.6,Flat,0,Reversible Defect,No Disease
+PT0214,59,Male,Typical Angina,124,203,<=120 mg/dl,Normal,158,No,2.9,Flat,0,Fixed Defect,No Disease
+PT0215,51,Male,Non-Anginal Pain,137,169,<=120 mg/dl,ST-T Abnormality,131,No,1.0,Downsloping,1,Reversible Defect,No Disease
+PT0216,60,Male,Typical Angina,133,242,<=120 mg/dl,Normal,142,No,1.1,Downsloping,1,Fixed Defect,No Disease
+PT0217,47,Female,Atypical Angina,94,242,<=120 mg/dl,Normal,116,No,2.1,Flat,2,Reversible Defect,No Disease
+PT0218,51,Male,Typical Angina,144,275,<=120 mg/dl,ST-T Abnormality,146,No,0.4,Flat,3,Reversible Defect,Heart Disease
+PT0219,49,Male,Non-Anginal Pain,134,296,<=120 mg/dl,ST-T Abnormality,174,No,0.5,Flat,0,Fixed Defect,No Disease
+PT0220,54,Male,Asymptomatic,139,243,<=120 mg/dl,ST-T Abnormality,164,Yes,2.6,Downsloping,0,Reversible Defect,No Disease
+PT0221,74,Male,Atypical Angina,197,343,<=120 mg/dl,Normal,181,No,2.5,Flat,0,Fixed Defect,Heart Disease
+PT0222,37,Male,Typical Angina,95,258,<=120 mg/dl,ST-T Abnormality,142,Yes,4.1,Downsloping,0,Fixed Defect,No Disease
+PT0223,60,Female,Non-Anginal Pain,160,228,<=120 mg/dl,ST-T Abnormality,179,Yes,2.6,Downsloping,2,Unknown,No Disease
+PT0224,39,Female,Typical Angina,126,163,<=120 mg/dl,Normal,144,No,0.1,Downsloping,0,Fixed Defect,No Disease
+PT0225,49,Male,Non-Anginal Pain,135,233,<=120 mg/dl,ST-T Abnormality,182,No,1.9,Flat,1,Fixed Defect,No Disease
+PT0226,63,Male,Atypical Angina,130,229,<=120 mg/dl,Normal,148,Yes,0.6,Downsloping,0,Reversible Defect,No Disease
+PT0227,54,Male,Typical Angina,123,296,<=120 mg/dl,Normal,165,No,5.2,Flat,0,Fixed Defect,No Disease
+PT0228,44,Male,Atypical Angina,121,271,<=120 mg/dl,ST-T Abnormality,182,No,0.7,Flat,0,Fixed Defect,No Disease
+PT0229,47,Male,Atypical Angina,136,185,<=120 mg/dl,ST-T Abnormality,144,Yes,0.9,Upsloping,0,Fixed Defect,No Disease
+PT0230,60,Female,Typical Angina,105,255,<=120 mg/dl,Normal,154,No,0.8,Flat,1,Fixed Defect,No Disease
+PT0231,47,Male,Non-Anginal Pain,143,281,<=120 mg/dl,ST-T Abnormality,178,Yes,0.4,Downsloping,0,Reversible Defect,No Disease
+PT0232,55,Female,Typical Angina,123,326,<=120 mg/dl,ST-T Abnormality,145,No,0.1,Flat,1,Fixed Defect,No Disease
+PT0233,54,Male,Non-Anginal Pain,111,293,<=120 mg/dl,ST-T Abnormality,118,Yes,2.5,Flat,2,Fixed Defect,No Disease
+PT0234,48,Male,Non-Anginal Pain,123,286,>120 mg/dl,Normal,198,No,1.8,Downsloping,0,Reversible Defect,No Disease
+PT0235,73,Male,Non-Anginal Pain,152,250,<=120 mg/dl,ST-T Abnormality,138,No,0.2,Upsloping,1,Fixed Defect,No Disease
+PT0236,59,Female,Atypical Angina,121,267,<=120 mg/dl,Normal,152,No,1.6,Downsloping,0,Reversible Defect,No Disease
+PT0237,35,Male,Atypical Angina,137,311,<=120 mg/dl,ST-T Abnormality,175,No,1.1,Flat,1,Fixed Defect,No Disease
+PT0238,55,Male,Typical Angina,118,177,>120 mg/dl,Normal,135,Yes,0.6,Upsloping,1,Fixed Defect,No Disease
+PT0239,48,Male,Non-Anginal Pain,143,228,<=120 mg/dl,Normal,125,No,0.3,Downsloping,4,Reversible Defect,No Disease
+PT0240,61,Female,Typical Angina,142,206,<=120 mg/dl,ST-T Abnormality,154,Yes,2.2,Flat,0,Reversible Defect,No Disease
+PT0241,46,Male,Atypical Angina,162,266,<=120 mg/dl,Normal,107,No,1.3,Downsloping,0,Fixed Defect,No Disease
+PT0242,52,Male,Typical Angina,128,310,<=120 mg/dl,Normal,142,No,0.9,Flat,0,Normal,No Disease
+PT0243,58,Female,Typical Angina,142,215,<=120 mg/dl,Normal,154,No,1.0,Upsloping,0,Fixed Defect,No Disease
+PT0244,61,Female,Atypical Angina,132,126,<=120 mg/dl,ST-T Abnormality,142,No,0.1,Upsloping,1,Fixed Defect,No Disease
+PT0245,43,Female,Typical Angina,153,225,>120 mg/dl,Normal,113,No,0.7,Flat,2,Reversible Defect,No Disease
+PT0246,50,Male,Non-Anginal Pain,118,294,>120 mg/dl,ST-T Abnormality,185,No,0.2,Flat,0,Fixed Defect,No Disease
+PT0247,49,Male,Typical Angina,143,274,>120 mg/dl,Normal,151,Yes,0.3,Downsloping,0,Fixed Defect,Heart Disease
+PT0248,48,Male,Typical Angina,127,269,<=120 mg/dl,Normal,181,Yes,1.2,Flat,0,Reversible Defect,No Disease
+PT0249,69,Female,Atypical Angina,129,232,<=120 mg/dl,Normal,143,No,2.7,Flat,0,Fixed Defect,No Disease
+PT0250,57,Male,Typical Angina,132,180,<=120 mg/dl,Normal,128,No,0.6,Flat,0,Fixed Defect,No Disease
+PT0251,42,Male,Typical Angina,135,273,<=120 mg/dl,Normal,155,No,0.3,Downsloping,0,Reversible Defect,No Disease
+PT0252,62,Male,Non-Anginal Pain,129,203,<=120 mg/dl,Normal,144,No,1.2,Downsloping,1,Reversible Defect,No Disease
+PT0253,73,Male,Typical Angina,134,360,<=120 mg/dl,ST-T Abnormality,121,No,2.3,Downsloping,0,Reversible Defect,No Disease
+PT0254,63,Female,Non-Anginal Pain,157,276,<=120 mg/dl,ST-T Abnormality,182,No,1.5,Downsloping,0,Fixed Defect,No Disease
+PT0255,40,Male,Typical Angina,147,216,<=120 mg/dl,Normal,134,Yes,2.2,Flat,2,Reversible Defect,Heart Disease
+PT0256,49,Male,Typical Angina,145,215,<=120 mg/dl,Normal,106,Yes,0.8,Flat,0,Fixed Defect,No Disease
+PT0257,65,Male,Non-Anginal Pain,123,242,<=120 mg/dl,ST-T Abnormality,179,No,1.5,Downsloping,1,Fixed Defect,Heart Disease
+PT0258,47,Male,Typical Angina,115,234,<=120 mg/dl,Normal,137,No,0.2,Downsloping,1,Reversible Defect,No Disease
+PT0259,57,Male,Typical Angina,147,305,<=120 mg/dl,Normal,135,No,0.5,Flat,1,Fixed Defect,No Disease
+PT0260,60,Male,Typical Angina,145,256,<=120 mg/dl,ST-T Abnormality,108,Yes,0.5,Flat,0,Reversible Defect,No Disease
+PT0261,45,Female,Typical Angina,156,208,<=120 mg/dl,ST-T Abnormality,189,No,0.8,Downsloping,0,Fixed Defect,No Disease
+PT0262,53,Female,Non-Anginal Pain,120,345,<=120 mg/dl,ST-T Abnormality,119,No,2.9,Downsloping,2,Normal,No Disease
+PT0263,29,Male,Typical Angina,127,249,<=120 mg/dl,Normal,150,Yes,2.3,Flat,1,Reversible Defect,No Disease
+PT0264,44,Male,Non-Anginal Pain,103,286,<=120 mg/dl,Normal,169,No,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0265,51,Female,Non-Anginal Pain,124,215,<=120 mg/dl,ST-T Abnormality,158,No,0.2,Flat,0,Reversible Defect,No Disease
+PT0266,42,Female,Typical Angina,147,265,<=120 mg/dl,Normal,147,No,0.5,Flat,0,Fixed Defect,No Disease
+PT0267,68,Female,Non-Anginal Pain,123,263,<=120 mg/dl,ST-T Abnormality,109,No,0.4,Flat,0,Reversible Defect,No Disease
+PT0268,41,Male,Typical Angina,141,148,>120 mg/dl,ST-T Abnormality,130,No,1.0,Flat,1,Fixed Defect,No Disease
+PT0269,50,Female,Asymptomatic,127,351,<=120 mg/dl,Normal,153,No,2.6,Upsloping,0,Fixed Defect,No Disease
+PT0270,55,Male,Typical Angina,136,314,>120 mg/dl,ST-T Abnormality,130,No,3.6,Downsloping,0,Fixed Defect,No Disease
+PT0271,66,Female,Non-Anginal Pain,111,226,<=120 mg/dl,ST-T Abnormality,153,No,1.2,Flat,1,Reversible Defect,No Disease
+PT0272,41,Male,Atypical Angina,132,189,<=120 mg/dl,ST-T Abnormality,164,Yes,2.0,Downsloping,0,Reversible Defect,No Disease
+PT0273,64,Female,Typical Angina,94,265,>120 mg/dl,Normal,171,No,0.8,Flat,1,Reversible Defect,No Disease
+PT0274,54,Male,Non-Anginal Pain,127,251,<=120 mg/dl,Normal,120,No,0.3,Flat,1,Fixed Defect,No Disease
+PT0275,45,Female,Non-Anginal Pain,103,265,<=120 mg/dl,Normal,199,No,0.8,Downsloping,0,Fixed Defect,No Disease
+PT0276,58,Male,Typical Angina,151,256,<=120 mg/dl,Normal,166,Yes,0.9,Downsloping,1,Fixed Defect,No Disease
+PT0277,55,Female,Typical Angina,144,273,<=120 mg/dl,ST-T Abnormality,148,Yes,1.5,Downsloping,1,Fixed Defect,No Disease
+PT0278,48,Male,Non-Anginal Pain,138,322,>120 mg/dl,Normal,174,No,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0279,54,Male,Non-Anginal Pain,156,276,<=120 mg/dl,Normal,202,No,0.5,Flat,0,Reversible Defect,No Disease
+PT0280,50,Male,Asymptomatic,114,192,<=120 mg/dl,Normal,115,Yes,0.5,Flat,0,Reversible Defect,No Disease
+PT0281,55,Male,Non-Anginal Pain,160,317,<=120 mg/dl,ST-T Abnormality,143,Yes,3.5,Downsloping,3,Fixed Defect,Heart Disease
+PT0282,59,Male,Asymptomatic,146,332,<=120 mg/dl,Normal,94,No,0.6,Downsloping,1,Fixed Defect,Heart Disease
+PT0283,68,Male,Non-Anginal Pain,126,410,<=120 mg/dl,Normal,153,Yes,1.5,Downsloping,0,Reversible Defect,No Disease
+PT0284,42,Male,Typical Angina,150,188,<=120 mg/dl,Normal,157,No,1.5,Downsloping,1,Fixed Defect,No Disease
+PT0285,73,Male,Typical Angina,112,259,<=120 mg/dl,ST-T Abnormality,148,Yes,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0286,36,Male,Non-Anginal Pain,116,138,<=120 mg/dl,Normal,133,Yes,0.9,Flat,1,Fixed Defect,No Disease
+PT0287,52,Male,Non-Anginal Pain,120,275,<=120 mg/dl,ST-T Abnormality,101,Yes,2.5,Downsloping,1,Fixed Defect,No Disease
+PT0288,59,Male,Typical Angina,122,218,<=120 mg/dl,ST-T Abnormality,157,Yes,0.7,Downsloping,0,Reversible Defect,No Disease
+PT0289,56,Male,Typical Angina,113,347,<=120 mg/dl,Normal,182,Yes,3.2,Downsloping,2,Fixed Defect,No Disease
+PT0290,48,Female,Asymptomatic,151,206,<=120 mg/dl,ST-T Abnormality,135,No,0.3,Upsloping,1,Fixed Defect,No Disease
+PT0291,52,Male,Atypical Angina,126,159,<=120 mg/dl,Normal,159,No,0.1,Flat,1,Fixed Defect,No Disease
+PT0292,49,Male,Typical Angina,136,222,<=120 mg/dl,ST-T Abnormality,112,No,2.4,Flat,0,Reversible Defect,No Disease
+PT0293,48,Female,Typical Angina,121,144,>120 mg/dl,ST-T Abnormality,159,No,2.1,Flat,2,Fixed Defect,No Disease
+PT0294,61,Male,Typical Angina,100,286,<=120 mg/dl,Normal,139,Yes,5.4,Downsloping,3,Fixed Defect,Heart Disease
+PT0295,57,Female,Typical Angina,135,139,>120 mg/dl,Normal,131,No,1.3,Upsloping,0,Reversible Defect,No Disease
+PT0296,47,Male,Typical Angina,98,248,<=120 mg/dl,Normal,131,No,3.0,Flat,0,Reversible Defect,No Disease
+PT0297,62,Female,Typical Angina,129,138,<=120 mg/dl,LV Hypertrophy,139,No,1.9,Flat,0,Reversible Defect,No Disease
+PT0298,56,Male,Non-Anginal Pain,107,230,<=120 mg/dl,Normal,157,Yes,2.0,Downsloping,1,Reversible Defect,No Disease
+PT0299,61,Male,Typical Angina,164,332,>120 mg/dl,ST-T Abnormality,118,No,0.9,Downsloping,1,Fixed Defect,No Disease
+PT0300,59,Male,Non-Anginal Pain,146,265,<=120 mg/dl,Normal,139,No,0.5,Flat,0,Fixed Defect,No Disease
+PT0301,46,Male,Non-Anginal Pain,132,202,>120 mg/dl,ST-T Abnormality,148,No,3.0,Flat,2,Fixed Defect,No Disease
+PT0302,48,Male,Typical Angina,152,245,>120 mg/dl,Normal,123,Yes,0.6,Flat,0,Fixed Defect,No Disease
+PT0303,60,Male,Non-Anginal Pain,116,247,<=120 mg/dl,ST-T Abnormality,190,No,0.9,Flat,2,Reversible Defect,No Disease
+PT0304,59,Female,Atypical Angina,140,271,<=120 mg/dl,Normal,129,No,0.6,Flat,0,Reversible Defect,No Disease
+PT0305,53,Male,Non-Anginal Pain,134,175,<=120 mg/dl,ST-T Abnormality,133,No,0.9,Downsloping,0,Reversible Defect,Heart Disease
+PT0306,55,Female,Typical Angina,135,277,<=120 mg/dl,Normal,126,No,0.7,Flat,0,Fixed Defect,No Disease
+PT0307,65,Male,Non-Anginal Pain,152,126,<=120 mg/dl,Normal,190,Yes,0.1,Upsloping,0,Reversible Defect,No Disease
+PT0308,48,Male,Atypical Angina,143,214,<=120 mg/dl,Normal,161,No,2.4,Downsloping,1,Reversible Defect,Heart Disease
+PT0309,58,Male,Typical Angina,135,221,<=120 mg/dl,ST-T Abnormality,127,No,0.6,Flat,0,Fixed Defect,No Disease
+PT0310,52,Male,Typical Angina,102,279,<=120 mg/dl,Normal,174,No,1.0,Downsloping,0,Reversible Defect,No Disease
+PT0311,52,Male,Non-Anginal Pain,114,248,<=120 mg/dl,ST-T Abnormality,153,No,0.2,Flat,0,Fixed Defect,No Disease
+PT0312,63,Male,Non-Anginal Pain,128,173,<=120 mg/dl,Normal,154,No,0.0,Downsloping,0,Fixed Defect,No Disease
+PT0313,61,Female,Typical Angina,132,195,<=120 mg/dl,ST-T Abnormality,141,No,0.3,Downsloping,1,Reversible Defect,No Disease
+PT0314,61,Male,Non-Anginal Pain,111,257,<=120 mg/dl,ST-T Abnormality,131,No,1.3,Downsloping,1,Reversible Defect,No Disease
+PT0315,65,Female,Typical Angina,171,242,<=120 mg/dl,ST-T Abnormality,156,No,0.1,Flat,0,Fixed Defect,No Disease
+PT0316,54,Male,Non-Anginal Pain,156,216,<=120 mg/dl,Normal,136,Yes,2.6,Flat,0,Fixed Defect,No Disease
+PT0317,60,Male,Typical Angina,141,221,<=120 mg/dl,Normal,190,Yes,0.3,Flat,0,Reversible Defect,No Disease
+PT0318,51,Male,Non-Anginal Pain,132,283,<=120 mg/dl,Normal,119,No,0.3,Downsloping,2,Reversible Defect,No Disease
+PT0319,56,Female,Typical Angina,127,220,<=120 mg/dl,Normal,184,No,0.2,Downsloping,2,Reversible Defect,No Disease
+PT0320,52,Female,Typical Angina,114,242,<=120 mg/dl,ST-T Abnormality,146,No,0.0,Flat,1,Fixed Defect,No Disease
+PT0321,54,Female,Typical Angina,132,359,<=120 mg/dl,ST-T Abnormality,155,No,1.6,Flat,3,Fixed Defect,No Disease
+PT0322,59,Male,Typical Angina,135,172,>120 mg/dl,ST-T Abnormality,168,No,2.3,Flat,2,Fixed Defect,No Disease
+PT0323,46,Female,Atypical Angina,109,150,<=120 mg/dl,Normal,134,No,1.0,Flat,2,Fixed Defect,Heart Disease
+PT0324,72,Male,Typical Angina,136,287,<=120 mg/dl,ST-T Abnormality,168,No,0.2,Flat,0,Fixed Defect,No Disease
+PT0325,44,Male,Non-Anginal Pain,128,211,<=120 mg/dl,Normal,86,No,0.4,Flat,0,Fixed Defect,No Disease
+PT0326,43,Female,Typical Angina,98,230,<=120 mg/dl,ST-T Abnormality,132,No,0.7,Downsloping,0,Fixed Defect,No Disease
+PT0327,64,Male,Typical Angina,116,206,<=120 mg/dl,Normal,127,Yes,3.4,Downsloping,0,Fixed Defect,No Disease
+PT0328,61,Male,Typical Angina,123,233,<=120 mg/dl,Normal,120,No,0.3,Downsloping,1,Reversible Defect,No Disease
+PT0329,59,Male,Typical Angina,163,330,<=120 mg/dl,Normal,144,No,1.4,Flat,0,Fixed Defect,No Disease
+PT0330,59,Male,Typical Angina,140,288,<=120 mg/dl,ST-T Abnormality,157,Yes,0.6,Downsloping,0,Fixed Defect,No Disease
+PT0331,53,Male,Typical Angina,108,291,<=120 mg/dl,ST-T Abnormality,165,No,0.4,Downsloping,0,Normal,No Disease
+PT0332,45,Male,Atypical Angina,139,173,<=120 mg/dl,Normal,154,No,0.7,Flat,0,Fixed Defect,No Disease
+PT0333,54,Male,Typical Angina,104,187,>120 mg/dl,Normal,133,No,0.1,Downsloping,1,Normal,No Disease
+PT0334,47,Male,Atypical Angina,149,126,<=120 mg/dl,Normal,157,No,1.8,Flat,3,Reversible Defect,Heart Disease
+PT0335,62,Female,Atypical Angina,122,204,<=120 mg/dl,ST-T Abnormality,151,No,0.3,Flat,1,Reversible Defect,No Disease
+PT0336,52,Male,Typical Angina,129,296,<=120 mg/dl,Normal,170,Yes,1.4,Flat,1,Fixed Defect,No Disease
+PT0337,46,Female,Typical Angina,153,273,<=120 mg/dl,ST-T Abnormality,166,No,0.1,Flat,1,Fixed Defect,No Disease
+PT0338,51,Male,Asymptomatic,109,235,<=120 mg/dl,LV Hypertrophy,149,No,3.4,Downsloping,0,Fixed Defect,No Disease
+PT0339,57,Male,Atypical Angina,107,245,<=120 mg/dl,ST-T Abnormality,128,Yes,0.2,Flat,0,Reversible Defect,No Disease
+PT0340,48,Male,Non-Anginal Pain,121,211,<=120 mg/dl,Normal,133,Yes,2.4,Flat,2,Fixed Defect,No Disease
+PT0341,46,Male,Typical Angina,148,257,<=120 mg/dl,ST-T Abnormality,136,No,1.8,Flat,0,Fixed Defect,No Disease
+PT0342,56,Male,Non-Anginal Pain,105,286,<=120 mg/dl,ST-T Abnormality,141,Yes,3.8,Downsloping,0,Reversible Defect,No Disease
+PT0343,56,Male,Non-Anginal Pain,94,162,<=120 mg/dl,Normal,155,No,0.7,Flat,1,Reversible Defect,No Disease
+PT0344,49,Female,Atypical Angina,123,262,<=120 mg/dl,ST-T Abnormality,165,No,1.4,Downsloping,0,Reversible Defect,No Disease
+PT0345,49,Female,Asymptomatic,140,295,<=120 mg/dl,ST-T Abnormality,147,No,0.5,Downsloping,0,Reversible Defect,No Disease
+PT0346,56,Male,Typical Angina,151,225,<=120 mg/dl,Normal,149,No,0.2,Flat,0,Reversible Defect,No Disease
+PT0347,40,Female,Typical Angina,123,283,<=120 mg/dl,Normal,152,Yes,0.6,Flat,0,Fixed Defect,No Disease
+PT0348,41,Male,Non-Anginal Pain,124,393,<=120 mg/dl,Normal,137,No,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0349,47,Male,Non-Anginal Pain,150,241,<=120 mg/dl,ST-T Abnormality,127,No,4.4,Flat,0,Reversible Defect,No Disease
+PT0350,52,Male,Typical Angina,99,267,<=120 mg/dl,Normal,108,No,0.1,Flat,1,Reversible Defect,No Disease
+PT0351,56,Male,Typical Angina,124,208,<=120 mg/dl,ST-T Abnormality,133,No,1.0,Downsloping,2,Reversible Defect,No Disease
+PT0352,67,Male,Typical Angina,134,256,<=120 mg/dl,ST-T Abnormality,159,No,1.1,Flat,0,Normal,No Disease
+PT0353,61,Female,Typical Angina,138,270,<=120 mg/dl,ST-T Abnormality,132,No,0.8,Flat,2,Fixed Defect,No Disease
+PT0354,52,Male,Non-Anginal Pain,122,257,>120 mg/dl,Normal,143,Yes,1.2,Flat,0,Fixed Defect,No Disease
+PT0355,53,Male,Atypical Angina,131,193,<=120 mg/dl,ST-T Abnormality,159,No,0.1,Flat,0,Fixed Defect,No Disease
+PT0356,44,Male,Typical Angina,94,257,<=120 mg/dl,Normal,160,No,0.9,Downsloping,0,Fixed Defect,No Disease
+PT0357,53,Male,Typical Angina,119,323,<=120 mg/dl,Normal,124,No,0.4,Downsloping,1,Reversible Defect,No Disease
+PT0358,51,Male,Typical Angina,138,270,<=120 mg/dl,ST-T Abnormality,171,No,3.1,Downsloping,0,Fixed Defect,No Disease
+PT0359,56,Female,Typical Angina,114,297,<=120 mg/dl,Normal,174,No,1.6,Downsloping,1,Reversible Defect,No Disease
+PT0360,46,Male,Non-Anginal Pain,132,234,<=120 mg/dl,ST-T Abnormality,123,Yes,4.0,Flat,1,Reversible Defect,No Disease
+PT0361,58,Male,Asymptomatic,138,285,>120 mg/dl,Normal,130,Yes,0.0,Flat,0,Fixed Defect,No Disease
+PT0362,67,Female,Non-Anginal Pain,125,261,>120 mg/dl,Normal,176,No,0.4,Flat,1,Fixed Defect,No Disease
+PT0363,53,Male,Typical Angina,133,197,<=120 mg/dl,Normal,145,No,0.2,Flat,3,Reversible Defect,No Disease
+PT0364,57,Female,Non-Anginal Pain,114,263,<=120 mg/dl,LV Hypertrophy,97,Yes,0.0,Downsloping,0,Reversible Defect,Heart Disease
+PT0365,60,Female,Non-Anginal Pain,127,195,>120 mg/dl,ST-T Abnormality,116,No,0.3,Downsloping,0,Reversible Defect,No Disease
+PT0366,50,Female,Non-Anginal Pain,141,214,<=120 mg/dl,ST-T Abnormality,143,No,1.2,Flat,1,Reversible Defect,No Disease
+PT0367,56,Male,Typical Angina,133,256,<=120 mg/dl,Normal,122,No,0.3,Upsloping,1,Reversible Defect,Heart Disease
+PT0368,54,Male,Typical Angina,121,262,<=120 mg/dl,Normal,139,Yes,0.8,Upsloping,0,Fixed Defect,No Disease
+PT0369,54,Male,Typical Angina,134,185,<=120 mg/dl,ST-T Abnormality,149,No,2.4,Flat,0,Reversible Defect,No Disease
+PT0370,47,Male,Typical Angina,143,301,<=120 mg/dl,Normal,182,Yes,1.3,Flat,0,Reversible Defect,No Disease
+PT0371,54,Female,Typical Angina,96,276,<=120 mg/dl,Normal,142,Yes,0.6,Downsloping,0,Reversible Defect,No Disease
+PT0372,58,Male,Typical Angina,150,210,<=120 mg/dl,ST-T Abnormality,173,No,0.5,Downsloping,0,Normal,No Disease
+PT0373,67,Male,Atypical Angina,125,167,<=120 mg/dl,Normal,181,Yes,0.7,Downsloping,3,Reversible Defect,No Disease
+PT0374,62,Female,Non-Anginal Pain,138,239,<=120 mg/dl,ST-T Abnormality,181,Yes,0.2,Flat,1,Fixed Defect,No Disease
+PT0375,73,Male,Atypical Angina,151,223,<=120 mg/dl,ST-T Abnormality,155,No,1.1,Flat,0,Reversible Defect,No Disease
+PT0376,47,Female,Typical Angina,107,252,<=120 mg/dl,Normal,103,No,0.5,Flat,1,Fixed Defect,No Disease
+PT0377,61,Male,Asymptomatic,118,228,<=120 mg/dl,Normal,159,No,2.1,Downsloping,2,Fixed Defect,No Disease
+PT0378,55,Male,Asymptomatic,126,142,<=120 mg/dl,Normal,173,No,1.6,Downsloping,0,Fixed Defect,No Disease
+PT0379,73,Female,Non-Anginal Pain,117,226,>120 mg/dl,ST-T Abnormality,147,No,1.0,Downsloping,0,Fixed Defect,No Disease
+PT0380,46,Female,Asymptomatic,160,231,>120 mg/dl,ST-T Abnormality,189,No,0.5,Flat,0,Fixed Defect,No Disease
+PT0381,46,Male,Atypical Angina,116,279,<=120 mg/dl,Normal,168,No,0.3,Downsloping,2,Reversible Defect,No Disease
+PT0382,48,Male,Asymptomatic,121,210,<=120 mg/dl,Normal,162,Yes,1.6,Flat,0,Unknown,No Disease
+PT0383,34,Female,Typical Angina,134,334,<=120 mg/dl,ST-T Abnormality,173,No,0.7,Downsloping,3,Fixed Defect,No Disease
+PT0384,49,Male,Typical Angina,110,147,<=120 mg/dl,ST-T Abnormality,156,No,0.3,Flat,0,Fixed Defect,No Disease
+PT0385,47,Female,Typical Angina,124,315,>120 mg/dl,Normal,91,No,0.2,Flat,0,Fixed Defect,No Disease
+PT0386,55,Male,Typical Angina,136,235,>120 mg/dl,Normal,137,No,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0387,57,Male,Typical Angina,125,291,<=120 mg/dl,Normal,176,No,1.7,Flat,0,Fixed Defect,No Disease
+PT0388,70,Female,Atypical Angina,129,251,<=120 mg/dl,ST-T Abnormality,130,No,0.3,Upsloping,2,Fixed Defect,No Disease
+PT0389,62,Female,Non-Anginal Pain,122,306,<=120 mg/dl,ST-T Abnormality,143,No,0.8,Upsloping,3,Reversible Defect,No Disease
+PT0390,48,Female,Atypical Angina,105,226,<=120 mg/dl,Normal,124,Yes,0.7,Upsloping,0,Fixed Defect,No Disease
+PT0391,45,Female,Typical Angina,136,189,<=120 mg/dl,ST-T Abnormality,190,Yes,1.0,Upsloping,3,Fixed Defect,No Disease
+PT0392,58,Female,Non-Anginal Pain,160,320,<=120 mg/dl,Normal,187,No,2.3,Flat,2,Fixed Defect,No Disease
+PT0393,42,Male,Non-Anginal Pain,131,241,<=120 mg/dl,Normal,128,Yes,2.2,Flat,0,Reversible Defect,No Disease
+PT0394,70,Female,Typical Angina,134,258,<=120 mg/dl,Normal,152,Yes,0.7,Flat,1,Fixed Defect,No Disease
+PT0395,64,Male,Non-Anginal Pain,142,311,<=120 mg/dl,ST-T Abnormality,133,No,0.0,Downsloping,0,Fixed Defect,No Disease
+PT0396,49,Male,Typical Angina,109,193,<=120 mg/dl,Normal,163,Yes,0.6,Flat,0,Fixed Defect,No Disease
+PT0397,38,Male,Typical Angina,159,277,<=120 mg/dl,ST-T Abnormality,160,Yes,1.0,Flat,0,Fixed Defect,No Disease
+PT0398,66,Male,Non-Anginal Pain,134,216,<=120 mg/dl,Normal,167,No,0.9,Downsloping,1,Fixed Defect,No Disease
+PT0399,52,Female,Typical Angina,158,240,<=120 mg/dl,Normal,156,No,1.2,Downsloping,0,Normal,No Disease
+PT0400,65,Male,Typical Angina,118,250,<=120 mg/dl,Normal,202,No,0.2,Downsloping,2,Fixed Defect,No Disease
+PT0401,39,Male,Non-Anginal Pain,161,168,>120 mg/dl,ST-T Abnormality,125,No,1.1,Flat,2,Fixed Defect,No Disease
+PT0402,48,Male,Non-Anginal Pain,144,206,<=120 mg/dl,Normal,109,Yes,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0403,54,Female,Typical Angina,140,317,<=120 mg/dl,ST-T Abnormality,139,No,1.5,Downsloping,0,Reversible Defect,No Disease
+PT0404,54,Male,Typical Angina,134,293,<=120 mg/dl,Normal,112,Yes,0.5,Downsloping,0,Reversible Defect,No Disease
+PT0405,49,Male,Typical Angina,126,243,<=120 mg/dl,Normal,114,Yes,1.4,Downsloping,1,Fixed Defect,No Disease
+PT0406,59,Female,Non-Anginal Pain,151,259,>120 mg/dl,Normal,125,No,0.1,Downsloping,0,Reversible Defect,No Disease
+PT0407,44,Male,Typical Angina,133,231,<=120 mg/dl,Normal,127,Yes,0.6,Downsloping,1,Reversible Defect,No Disease
+PT0408,52,Male,Typical Angina,97,317,>120 mg/dl,Normal,127,No,1.3,Downsloping,0,Reversible Defect,No Disease
+PT0409,55,Male,Asymptomatic,112,236,<=120 mg/dl,Normal,160,No,0.3,Flat,0,Fixed Defect,No Disease
+PT0410,58,Male,Atypical Angina,127,259,>120 mg/dl,ST-T Abnormality,137,No,1.7,Downsloping,0,Reversible Defect,No Disease
+PT0411,60,Male,Typical Angina,136,306,<=120 mg/dl,ST-T Abnormality,144,No,1.1,Downsloping,0,Fixed Defect,No Disease
+PT0412,43,Female,Atypical Angina,130,206,>120 mg/dl,Normal,169,No,1.0,Upsloping,2,Fixed Defect,No Disease
+PT0413,40,Male,Non-Anginal Pain,151,328,<=120 mg/dl,Normal,131,Yes,0.5,Downsloping,3,Fixed Defect,No Disease
+PT0414,65,Male,Typical Angina,97,167,<=120 mg/dl,Normal,142,Yes,0.7,Flat,0,Fixed Defect,No Disease
+PT0415,56,Female,Typical Angina,133,331,<=120 mg/dl,Normal,157,No,1.0,Flat,0,Fixed Defect,No Disease
+PT0416,47,Female,Non-Anginal Pain,100,227,>120 mg/dl,Normal,104,Yes,0.7,Downsloping,0,Fixed Defect,No Disease
+PT0417,67,Male,Typical Angina,143,234,<=120 mg/dl,ST-T Abnormality,94,Yes,1.3,Flat,0,Reversible Defect,No Disease
+PT0418,55,Female,Atypical Angina,129,148,<=120 mg/dl,Normal,156,No,0.6,Flat,0,Fixed Defect,No Disease
+PT0419,64,Male,Typical Angina,138,223,>120 mg/dl,Normal,160,No,0.2,Flat,1,Fixed Defect,No Disease
+PT0420,54,Female,Typical Angina,116,192,<=120 mg/dl,Normal,196,Yes,0.3,Flat,3,Fixed Defect,No Disease
+PT0421,72,Female,Typical Angina,152,215,<=120 mg/dl,Normal,152,No,0.0,Flat,0,Fixed Defect,No Disease
+PT0422,69,Female,Typical Angina,148,239,<=120 mg/dl,ST-T Abnormality,167,No,0.4,Flat,1,Fixed Defect,Heart Disease
+PT0423,51,Male,Typical Angina,140,296,<=120 mg/dl,Normal,144,No,1.5,Flat,0,Reversible Defect,No Disease
+PT0424,62,Male,Typical Angina,128,257,>120 mg/dl,Normal,155,Yes,1.7,Downsloping,0,Fixed Defect,No Disease
+PT0425,59,Male,Non-Anginal Pain,140,262,<=120 mg/dl,ST-T Abnormality,187,No,0.2,Downsloping,0,Fixed Defect,Heart Disease
+PT0426,66,Male,Asymptomatic,118,190,<=120 mg/dl,Normal,100,No,3.5,Flat,0,Reversible Defect,No Disease
+PT0427,45,Female,Non-Anginal Pain,145,201,>120 mg/dl,ST-T Abnormality,158,No,0.8,Downsloping,0,Fixed Defect,No Disease
+PT0428,60,Male,Non-Anginal Pain,159,340,<=120 mg/dl,ST-T Abnormality,198,Yes,2.7,Upsloping,0,Reversible Defect,No Disease
+PT0429,63,Male,Typical Angina,149,208,<=120 mg/dl,Normal,155,No,1.3,Upsloping,0,Fixed Defect,No Disease
+PT0430,38,Male,Asymptomatic,118,333,<=120 mg/dl,ST-T Abnormality,186,No,1.4,Flat,0,Fixed Defect,No Disease
+PT0431,43,Female,Typical Angina,137,234,<=120 mg/dl,Normal,134,Yes,0.1,Downsloping,1,Fixed Defect,No Disease
+PT0432,35,Male,Asymptomatic,109,247,<=120 mg/dl,ST-T Abnormality,148,No,0.3,Downsloping,2,Fixed Defect,No Disease
+PT0433,51,Female,Asymptomatic,140,302,>120 mg/dl,Normal,149,Yes,0.0,Flat,0,Fixed Defect,No Disease
+PT0434,60,Male,Non-Anginal Pain,138,313,<=120 mg/dl,Normal,97,Yes,1.4,Flat,0,Reversible Defect,No Disease
+PT0435,67,Male,Asymptomatic,99,241,<=120 mg/dl,ST-T Abnormality,122,Yes,0.5,Flat,0,Reversible Defect,No Disease
+PT0436,54,Male,Atypical Angina,111,226,<=120 mg/dl,ST-T Abnormality,123,No,1.7,Flat,2,Reversible Defect,No Disease
+PT0437,68,Male,Typical Angina,126,244,<=120 mg/dl,LV Hypertrophy,167,No,0.5,Downsloping,0,Reversible Defect,No Disease
+PT0438,41,Male,Typical Angina,125,264,>120 mg/dl,ST-T Abnormality,169,Yes,1.9,Flat,0,Fixed Defect,No Disease
+PT0439,38,Male,Atypical Angina,110,293,>120 mg/dl,Normal,156,Yes,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0440,53,Male,Typical Angina,137,247,<=120 mg/dl,Normal,167,No,0.2,Flat,0,Fixed Defect,No Disease
+PT0441,57,Male,Atypical Angina,135,279,<=120 mg/dl,Normal,145,Yes,0.5,Downsloping,0,Reversible Defect,Heart Disease
+PT0442,53,Male,Asymptomatic,127,332,<=120 mg/dl,Normal,176,No,0.6,Downsloping,3,Fixed Defect,No Disease
+PT0443,35,Male,Typical Angina,118,266,<=120 mg/dl,Normal,149,No,0.5,Flat,2,Reversible Defect,No Disease
+PT0444,53,Female,Non-Anginal Pain,148,263,<=120 mg/dl,ST-T Abnormality,150,No,1.6,Downsloping,0,Reversible Defect,Heart Disease
+PT0445,42,Male,Non-Anginal Pain,159,168,<=120 mg/dl,Normal,142,Yes,0.1,Downsloping,0,Fixed Defect,No Disease
+PT0446,60,Male,Asymptomatic,122,126,<=120 mg/dl,Normal,164,No,0.5,Flat,0,Normal,No Disease
+PT0447,57,Female,Asymptomatic,120,267,<=120 mg/dl,Normal,139,No,2.0,Flat,0,Fixed Defect,No Disease
+PT0448,45,Male,Atypical Angina,139,242,<=120 mg/dl,ST-T Abnormality,171,Yes,0.1,Downsloping,2,Fixed Defect,Heart Disease
+PT0449,49,Female,Asymptomatic,124,220,<=120 mg/dl,ST-T Abnormality,122,No,3.1,Flat,0,Reversible Defect,No Disease
+PT0450,44,Male,Non-Anginal Pain,128,259,<=120 mg/dl,ST-T Abnormality,123,No,4.7,Upsloping,0,Reversible Defect,No Disease
+PT0451,53,Male,Typical Angina,143,243,<=120 mg/dl,Normal,164,No,0.1,Flat,0,Fixed Defect,No Disease
+PT0452,62,Male,Atypical Angina,98,305,<=120 mg/dl,ST-T Abnormality,146,No,0.4,Downsloping,2,Fixed Defect,No Disease
+PT0453,45,Male,Non-Anginal Pain,153,251,>120 mg/dl,Normal,138,Yes,0.5,Downsloping,1,Reversible Defect,No Disease
+PT0454,58,Male,Typical Angina,132,208,<=120 mg/dl,ST-T Abnormality,169,Yes,1.6,Downsloping,0,Fixed Defect,Heart Disease
+PT0455,49,Male,Non-Anginal Pain,124,298,<=120 mg/dl,ST-T Abnormality,135,No,1.0,Downsloping,0,Fixed Defect,No Disease
+PT0456,46,Male,Non-Anginal Pain,129,235,<=120 mg/dl,Normal,144,Yes,1.1,Flat,0,Reversible Defect,No Disease
+PT0457,53,Female,Typical Angina,130,274,<=120 mg/dl,Normal,181,No,1.6,Downsloping,3,Reversible Defect,No Disease
+PT0458,44,Male,Atypical Angina,101,222,>120 mg/dl,ST-T Abnormality,184,No,0.1,Downsloping,0,Normal,No Disease
+PT0459,49,Female,Non-Anginal Pain,156,213,<=120 mg/dl,Normal,185,No,2.0,Flat,0,Fixed Defect,No Disease
+PT0460,43,Male,Atypical Angina,131,251,<=120 mg/dl,ST-T Abnormality,142,No,1.3,Flat,0,Reversible Defect,No Disease
+PT0461,71,Male,Typical Angina,138,247,>120 mg/dl,Normal,177,No,0.9,Upsloping,1,Reversible Defect,No Disease
+PT0462,54,Male,Typical Angina,147,271,<=120 mg/dl,Normal,127,No,2.4,Downsloping,0,Reversible Defect,No Disease
+PT0463,47,Female,Typical Angina,113,233,<=120 mg/dl,Normal,128,No,1.3,Downsloping,0,Fixed Defect,No Disease
+PT0464,55,Female,Asymptomatic,139,151,<=120 mg/dl,Normal,94,No,0.2,Downsloping,1,Reversible Defect,No Disease
+PT0465,52,Male,Typical Angina,126,224,<=120 mg/dl,Normal,187,No,0.6,Downsloping,1,Fixed Defect,No Disease
+PT0466,52,Female,Non-Anginal Pain,145,288,<=120 mg/dl,Normal,129,No,0.7,Upsloping,1,Reversible Defect,No Disease
+PT0467,59,Female,Typical Angina,94,231,<=120 mg/dl,ST-T Abnormality,146,Yes,0.1,Downsloping,2,Fixed Defect,No Disease
+PT0468,60,Female,Typical Angina,129,234,<=120 mg/dl,Normal,128,No,3.4,Downsloping,0,Fixed Defect,No Disease
+PT0469,49,Male,Non-Anginal Pain,120,298,>120 mg/dl,ST-T Abnormality,164,No,0.2,Flat,0,Reversible Defect,No Disease
+PT0470,48,Male,Non-Anginal Pain,138,209,<=120 mg/dl,ST-T Abnormality,140,Yes,1.3,Downsloping,3,Fixed Defect,No Disease
+PT0471,51,Male,Typical Angina,138,166,<=120 mg/dl,ST-T Abnormality,118,Yes,0.8,Flat,0,Fixed Defect,No Disease
+PT0472,33,Female,Typical Angina,118,238,<=120 mg/dl,Normal,159,No,0.0,Downsloping,1,Reversible Defect,No Disease
+PT0473,40,Male,Typical Angina,118,221,<=120 mg/dl,Normal,116,No,2.8,Downsloping,1,Fixed Defect,No Disease
+PT0474,66,Male,Atypical Angina,129,196,<=120 mg/dl,Normal,129,Yes,2.1,Downsloping,0,Reversible Defect,Heart Disease
+PT0475,68,Male,Non-Anginal Pain,115,237,>120 mg/dl,ST-T Abnormality,100,No,0.8,Downsloping,0,Fixed Defect,No Disease
+PT0476,51,Female,Typical Angina,145,272,<=120 mg/dl,ST-T Abnormality,116,Yes,0.3,Flat,1,Fixed Defect,No Disease
+PT0477,59,Female,Typical Angina,124,246,<=120 mg/dl,Normal,153,Yes,0.1,Downsloping,2,Reversible Defect,No Disease
+PT0478,56,Female,Typical Angina,94,262,<=120 mg/dl,Normal,103,No,0.5,Flat,0,Normal,No Disease
+PT0479,77,Male,Non-Anginal Pain,124,341,<=120 mg/dl,ST-T Abnormality,114,Yes,0.3,Downsloping,0,Reversible Defect,No Disease
+PT0480,64,Male,Asymptomatic,113,229,>120 mg/dl,Normal,148,No,0.8,Downsloping,0,Fixed Defect,No Disease
+PT0481,52,Female,Typical Angina,103,261,<=120 mg/dl,ST-T Abnormality,136,No,3.7,Downsloping,0,Reversible Defect,No Disease
+PT0482,45,Female,Non-Anginal Pain,109,220,>120 mg/dl,ST-T Abnormality,194,Yes,0.9,Upsloping,0,Fixed Defect,No Disease
+PT0483,39,Female,Typical Angina,132,202,<=120 mg/dl,ST-T Abnormality,191,No,2.4,Downsloping,0,Fixed Defect,No Disease
+PT0484,55,Male,Typical Angina,153,216,<=120 mg/dl,Normal,129,Yes,1.2,Downsloping,3,Reversible Defect,No Disease
+PT0485,47,Female,Non-Anginal Pain,136,222,<=120 mg/dl,Normal,161,Yes,0.7,Downsloping,1,Fixed Defect,No Disease
+PT0486,41,Male,Non-Anginal Pain,120,265,<=120 mg/dl,ST-T Abnormality,166,Yes,2.1,Flat,1,Reversible Defect,No Disease
+PT0487,48,Male,Asymptomatic,138,369,<=120 mg/dl,ST-T Abnormality,135,No,0.7,Flat,0,Reversible Defect,No Disease
+PT0488,44,Male,Atypical Angina,123,209,<=120 mg/dl,Normal,114,No,2.2,Upsloping,0,Reversible Defect,No Disease
+PT0489,69,Female,Typical Angina,119,225,<=120 mg/dl,Normal,148,No,0.4,Downsloping,3,Reversible Defect,No Disease
+PT0490,61,Female,Non-Anginal Pain,111,243,<=120 mg/dl,ST-T Abnormality,145,No,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0491,53,Male,Typical Angina,101,267,<=120 mg/dl,ST-T Abnormality,138,No,2.1,Downsloping,0,Fixed Defect,No Disease
+PT0492,67,Male,Atypical Angina,124,260,<=120 mg/dl,ST-T Abnormality,159,Yes,1.0,Flat,0,Normal,Heart Disease
+PT0493,54,Male,Typical Angina,133,313,>120 mg/dl,LV Hypertrophy,131,Yes,2.4,Flat,2,Fixed Defect,No Disease
+PT0494,46,Male,Non-Anginal Pain,129,126,<=120 mg/dl,Normal,122,No,3.1,Downsloping,2,Fixed Defect,No Disease
+PT0495,67,Female,Typical Angina,123,126,<=120 mg/dl,Normal,151,No,0.1,Downsloping,0,Fixed Defect,No Disease
+PT0496,58,Male,Typical Angina,114,221,<=120 mg/dl,ST-T Abnormality,157,Yes,0.8,Downsloping,2,Fixed Defect,No Disease
+PT0497,44,Male,Non-Anginal Pain,141,304,<=120 mg/dl,ST-T Abnormality,121,No,0.5,Downsloping,0,Normal,No Disease
+PT0498,52,Female,Typical Angina,108,165,<=120 mg/dl,Normal,170,No,1.1,Flat,0,Normal,No Disease
+PT0499,46,Male,Atypical Angina,144,126,<=120 mg/dl,Normal,108,Yes,1.7,Downsloping,2,Reversible Defect,No Disease
+PT0500,41,Male,Typical Angina,113,276,<=120 mg/dl,ST-T Abnormality,135,No,0.4,Downsloping,2,Fixed Defect,No Disease
+PT0501,62,Male,Typical Angina,118,259,>120 mg/dl,Normal,143,No,0.9,Flat,1,Fixed Defect,No Disease
+PT0502,71,Male,Typical Angina,106,190,<=120 mg/dl,Normal,134,Yes,1.4,Flat,0,Reversible Defect,No Disease
+PT0503,41,Male,Typical Angina,122,195,<=120 mg/dl,ST-T Abnormality,136,No,0.2,Flat,2,Fixed Defect,No Disease
+PT0504,59,Male,Non-Anginal Pain,147,196,<=120 mg/dl,ST-T Abnormality,192,Yes,1.9,Upsloping,1,Reversible Defect,No Disease
+PT0505,48,Female,Typical Angina,139,252,<=120 mg/dl,ST-T Abnormality,129,No,1.0,Downsloping,2,Fixed Defect,No Disease
+PT0506,49,Male,Asymptomatic,147,214,<=120 mg/dl,Normal,202,No,3.3,Flat,0,Fixed Defect,No Disease
+PT0507,48,Male,Atypical Angina,139,272,<=120 mg/dl,ST-T Abnormality,159,Yes,0.5,Flat,3,Reversible Defect,No Disease
+PT0508,46,Female,Typical Angina,112,126,<=120 mg/dl,ST-T Abnormality,151,No,0.1,Flat,4,Reversible Defect,No Disease
+PT0509,54,Male,Atypical Angina,125,202,<=120 mg/dl,ST-T Abnormality,159,Yes,0.8,Downsloping,0,Fixed Defect,No Disease
+PT0510,46,Male,Atypical Angina,117,188,<=120 mg/dl,ST-T Abnormality,202,Yes,0.1,Flat,2,Reversible Defect,No Disease
+PT0511,56,Male,Non-Anginal Pain,153,233,<=120 mg/dl,Normal,126,Yes,3.8,Downsloping,0,Fixed Defect,No Disease
+PT0512,53,Male,Typical Angina,110,219,<=120 mg/dl,Normal,123,Yes,0.0,Upsloping,0,Fixed Defect,No Disease
+PT0513,51,Male,Typical Angina,146,288,<=120 mg/dl,Normal,131,No,1.5,Flat,1,Fixed Defect,No Disease
+PT0514,45,Female,Non-Anginal Pain,146,150,>120 mg/dl,Normal,149,Yes,0.8,Flat,0,Fixed Defect,No Disease
+PT0515,48,Female,Asymptomatic,162,249,>120 mg/dl,ST-T Abnormality,109,No,0.5,Flat,0,Fixed Defect,No Disease
+PT0516,60,Female,Non-Anginal Pain,124,276,<=120 mg/dl,ST-T Abnormality,149,No,0.1,Flat,2,Reversible Defect,No Disease
+PT0517,58,Male,Typical Angina,143,343,<=120 mg/dl,ST-T Abnormality,187,Yes,1.1,Upsloping,0,Fixed Defect,No Disease
+PT0518,45,Male,Non-Anginal Pain,169,221,<=120 mg/dl,ST-T Abnormality,152,No,1.0,Downsloping,0,Fixed Defect,No Disease
+PT0519,54,Female,Atypical Angina,120,263,<=120 mg/dl,Normal,142,No,0.4,Downsloping,3,Fixed Defect,No Disease
+PT0520,60,Male,Atypical Angina,104,153,<=120 mg/dl,Normal,134,No,2.7,Flat,0,Reversible Defect,Heart Disease
+PT0521,38,Male,Typical Angina,99,126,<=120 mg/dl,Normal,169,No,0.4,Upsloping,0,Reversible Defect,No Disease
+PT0522,58,Male,Atypical Angina,143,290,<=120 mg/dl,Normal,130,Yes,0.7,Downsloping,0,Reversible Defect,No Disease
+PT0523,48,Male,Typical Angina,98,246,<=120 mg/dl,Normal,191,No,0.9,Downsloping,0,Reversible Defect,No Disease
+PT0524,59,Female,Typical Angina,124,308,<=120 mg/dl,ST-T Abnormality,193,No,0.1,Flat,1,Reversible Defect,No Disease
+PT0525,47,Male,Non-Anginal Pain,138,175,>120 mg/dl,LV Hypertrophy,154,Yes,3.0,Downsloping,2,Reversible Defect,No Disease
+PT0526,37,Male,Typical Angina,134,274,<=120 mg/dl,Normal,148,No,0.5,Downsloping,0,Reversible Defect,No Disease
+PT0527,39,Male,Typical Angina,138,344,<=120 mg/dl,Normal,172,No,0.1,Downsloping,2,Fixed Defect,No Disease
+PT0528,54,Male,Typical Angina,134,268,<=120 mg/dl,ST-T Abnormality,174,No,0.5,Flat,0,Fixed Defect,No Disease
+PT0529,56,Male,Asymptomatic,152,261,<=120 mg/dl,Normal,130,No,1.0,Flat,0,Reversible Defect,No Disease
+PT0530,45,Male,Atypical Angina,114,247,<=120 mg/dl,ST-T Abnormality,136,No,0.8,Upsloping,1,Fixed Defect,No Disease
+PT0531,59,Female,Typical Angina,119,165,<=120 mg/dl,ST-T Abnormality,118,Yes,1.3,Downsloping,1,Fixed Defect,No Disease
+PT0532,39,Male,Non-Anginal Pain,117,317,>120 mg/dl,ST-T Abnormality,158,No,0.1,Downsloping,0,Fixed Defect,No Disease
+PT0533,53,Male,Non-Anginal Pain,145,215,<=120 mg/dl,Normal,164,Yes,0.4,Flat,0,Reversible Defect,No Disease
+PT0534,43,Male,Typical Angina,146,273,<=120 mg/dl,ST-T Abnormality,117,Yes,1.9,Downsloping,0,Normal,No Disease
+PT0535,48,Female,Non-Anginal Pain,138,165,<=120 mg/dl,Normal,138,Yes,0.1,Downsloping,0,Reversible Defect,No Disease
+PT0536,54,Female,Non-Anginal Pain,151,185,<=120 mg/dl,ST-T Abnormality,118,No,2.1,Downsloping,0,Reversible Defect,No Disease
+PT0537,46,Female,Non-Anginal Pain,110,321,<=120 mg/dl,Normal,128,No,0.1,Downsloping,1,Reversible Defect,No Disease
+PT0538,50,Male,Typical Angina,159,228,>120 mg/dl,Normal,161,No,2.0,Downsloping,0,Reversible Defect,No Disease
+PT0539,63,Male,Non-Anginal Pain,156,322,>120 mg/dl,ST-T Abnormality,132,Yes,0.5,Flat,1,Reversible Defect,No Disease
+PT0540,48,Female,Atypical Angina,143,242,<=120 mg/dl,ST-T Abnormality,142,No,1.0,Downsloping,0,Fixed Defect,No Disease
+PT0541,61,Male,Typical Angina,161,151,<=120 mg/dl,ST-T Abnormality,111,No,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0542,43,Male,Typical Angina,102,293,<=120 mg/dl,ST-T Abnormality,153,No,0.1,Flat,0,Fixed Defect,No Disease
+PT0543,58,Male,Typical Angina,122,216,<=120 mg/dl,ST-T Abnormality,147,No,0.3,Flat,0,Reversible Defect,No Disease
+PT0544,66,Male,Typical Angina,118,283,>120 mg/dl,Normal,132,No,0.2,Downsloping,2,Reversible Defect,No Disease
+PT0545,31,Male,Non-Anginal Pain,143,248,<=120 mg/dl,ST-T Abnormality,144,No,0.4,Flat,0,Reversible Defect,No Disease
+PT0546,46,Male,Typical Angina,113,166,<=120 mg/dl,ST-T Abnormality,153,No,0.8,Downsloping,0,Fixed Defect,No Disease
+PT0547,59,Female,Typical Angina,143,255,<=120 mg/dl,ST-T Abnormality,130,No,1.0,Upsloping,2,Fixed Defect,No Disease
+PT0548,52,Male,Atypical Angina,154,361,<=120 mg/dl,ST-T Abnormality,115,No,1.7,Upsloping,1,Fixed Defect,No Disease
+PT0549,57,Male,Typical Angina,142,272,>120 mg/dl,Normal,190,Yes,1.2,Flat,0,Unknown,No Disease
+PT0550,48,Male,Asymptomatic,135,244,<=120 mg/dl,ST-T Abnormality,134,No,1.0,Flat,0,Fixed Defect,No Disease
+PT0551,54,Male,Typical Angina,114,302,<=120 mg/dl,Normal,146,No,0.6,Downsloping,1,Fixed Defect,No Disease
+PT0552,52,Male,Typical Angina,116,257,<=120 mg/dl,Normal,172,No,0.7,Downsloping,3,Reversible Defect,No Disease
+PT0553,64,Female,Typical Angina,152,257,<=120 mg/dl,ST-T Abnormality,202,No,0.6,Flat,2,Fixed Defect,No Disease
+PT0554,56,Male,Typical Angina,144,190,<=120 mg/dl,Normal,120,Yes,2.0,Flat,0,Fixed Defect,No Disease
+PT0555,57,Female,Typical Angina,130,259,<=120 mg/dl,ST-T Abnormality,159,No,0.3,Flat,4,Reversible Defect,No Disease
+PT0556,50,Female,Non-Anginal Pain,123,300,<=120 mg/dl,Normal,132,Yes,0.0,Flat,0,Fixed Defect,No Disease
+PT0557,49,Male,Asymptomatic,96,203,<=120 mg/dl,Normal,136,Yes,1.2,Downsloping,0,Unknown,No Disease
+PT0558,50,Male,Typical Angina,112,321,<=120 mg/dl,ST-T Abnormality,132,Yes,0.2,Flat,2,Fixed Defect,No Disease
+PT0559,57,Female,Non-Anginal Pain,163,242,<=120 mg/dl,ST-T Abnormality,123,No,2.4,Flat,0,Fixed Defect,No Disease
+PT0560,50,Male,Non-Anginal Pain,109,200,<=120 mg/dl,ST-T Abnormality,148,No,2.2,Flat,0,Fixed Defect,No Disease
+PT0561,56,Male,Non-Anginal Pain,134,298,<=120 mg/dl,ST-T Abnormality,115,Yes,0.1,Flat,0,Fixed Defect,No Disease
+PT0562,72,Female,Typical Angina,148,232,<=120 mg/dl,ST-T Abnormality,170,No,0.1,Flat,0,Fixed Defect,No Disease
+PT0563,61,Male,Typical Angina,109,286,<=120 mg/dl,Normal,150,Yes,0.8,Flat,1,Fixed Defect,No Disease
+PT0564,51,Male,Typical Angina,134,231,<=120 mg/dl,Normal,158,Yes,1.0,Downsloping,1,Fixed Defect,No Disease
+PT0565,64,Male,Non-Anginal Pain,146,243,<=120 mg/dl,Normal,138,Yes,0.4,Downsloping,0,Reversible Defect,No Disease
+PT0566,50,Female,Non-Anginal Pain,131,272,>120 mg/dl,ST-T Abnormality,140,No,1.4,Downsloping,0,Fixed Defect,No Disease
+PT0567,35,Male,Typical Angina,179,262,<=120 mg/dl,ST-T Abnormality,155,Yes,1.0,Flat,3,Reversible Defect,No Disease
+PT0568,44,Male,Typical Angina,102,143,<=120 mg/dl,Normal,122,Yes,0.4,Flat,2,Fixed Defect,Heart Disease
+PT0569,37,Male,Non-Anginal Pain,148,188,<=120 mg/dl,ST-T Abnormality,140,Yes,0.0,Downsloping,0,Fixed Defect,No Disease
+PT0570,50,Female,Non-Anginal Pain,128,295,<=120 mg/dl,ST-T Abnormality,129,No,1.5,Downsloping,3,Reversible Defect,Heart Disease
+PT0571,54,Male,Asymptomatic,144,240,<=120 mg/dl,Normal,128,No,0.3,Downsloping,1,Fixed Defect,No Disease
+PT0572,69,Female,Non-Anginal Pain,138,219,<=120 mg/dl,Normal,100,No,2.0,Flat,0,Fixed Defect,No Disease
+PT0573,56,Male,Typical Angina,118,176,<=120 mg/dl,ST-T Abnormality,179,No,0.6,Upsloping,0,Reversible Defect,No Disease
+PT0574,52,Female,Atypical Angina,134,190,<=120 mg/dl,ST-T Abnormality,133,No,0.9,Downsloping,0,Fixed Defect,No Disease
+PT0575,61,Male,Non-Anginal Pain,99,141,<=120 mg/dl,ST-T Abnormality,175,Yes,2.3,Downsloping,1,Reversible Defect,No Disease
+PT0576,34,Male,Typical Angina,141,241,<=120 mg/dl,Normal,173,No,2.2,Downsloping,0,Reversible Defect,No Disease
+PT0577,56,Male,Atypical Angina,136,215,<=120 mg/dl,LV Hypertrophy,119,Yes,0.5,Downsloping,0,Fixed Defect,No Disease
+PT0578,60,Female,Non-Anginal Pain,141,196,<=120 mg/dl,Normal,123,No,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0579,40,Female,Typical Angina,148,243,<=120 mg/dl,Normal,202,No,1.6,Flat,3,Fixed Defect,No Disease
+PT0580,64,Male,Non-Anginal Pain,137,265,>120 mg/dl,LV Hypertrophy,189,No,0.6,Downsloping,0,Reversible Defect,No Disease
+PT0581,57,Male,Atypical Angina,133,355,<=120 mg/dl,Normal,148,No,0.2,Downsloping,2,Reversible Defect,No Disease
+PT0582,50,Male,Asymptomatic,116,168,<=120 mg/dl,ST-T Abnormality,154,Yes,2.6,Downsloping,3,Reversible Defect,No Disease
+PT0583,59,Male,Typical Angina,118,307,>120 mg/dl,Normal,134,No,0.2,Flat,0,Fixed Defect,No Disease
+PT0584,74,Male,Typical Angina,151,297,<=120 mg/dl,ST-T Abnormality,158,No,0.0,Flat,0,Reversible Defect,No Disease
+PT0585,55,Male,Atypical Angina,155,206,<=120 mg/dl,ST-T Abnormality,132,No,0.0,Downsloping,0,Fixed Defect,No Disease
+PT0586,56,Male,Typical Angina,126,257,<=120 mg/dl,Normal,102,Yes,1.1,Flat,2,Fixed Defect,No Disease
+PT0587,49,Male,Non-Anginal Pain,131,223,>120 mg/dl,ST-T Abnormality,118,No,1.2,Downsloping,0,Reversible Defect,Heart Disease
+PT0588,46,Male,Non-Anginal Pain,115,256,>120 mg/dl,Normal,149,No,0.4,Flat,0,Normal,No Disease
+PT0589,61,Male,Typical Angina,150,325,<=120 mg/dl,ST-T Abnormality,122,No,0.4,Flat,0,Reversible Defect,No Disease
+PT0590,46,Female,Atypical Angina,142,278,<=120 mg/dl,Normal,147,No,0.5,Downsloping,0,Fixed Defect,No Disease
+PT0591,54,Male,Atypical Angina,164,273,<=120 mg/dl,Normal,124,No,1.3,Flat,3,Reversible Defect,No Disease
+PT0592,49,Male,Typical Angina,116,224,<=120 mg/dl,Normal,131,Yes,0.1,Flat,1,Fixed Defect,No Disease
+PT0593,58,Male,Asymptomatic,124,169,<=120 mg/dl,Normal,168,No,2.9,Flat,2,Fixed Defect,No Disease
+PT0594,57,Female,Non-Anginal Pain,134,236,<=120 mg/dl,ST-T Abnormality,154,No,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0595,63,Male,Non-Anginal Pain,141,309,<=120 mg/dl,Normal,148,No,6.2,Flat,0,Fixed Defect,No Disease
+PT0596,49,Male,Non-Anginal Pain,127,167,<=120 mg/dl,Normal,169,No,0.2,Downsloping,3,Fixed Defect,No Disease
+PT0597,51,Male,Typical Angina,116,192,<=120 mg/dl,Normal,160,No,1.6,Flat,0,Reversible Defect,No Disease
+PT0598,45,Female,Asymptomatic,145,253,<=120 mg/dl,Normal,182,Yes,0.3,Downsloping,3,Normal,Heart Disease
+PT0599,50,Male,Non-Anginal Pain,143,195,<=120 mg/dl,ST-T Abnormality,138,Yes,0.1,Flat,0,Normal,No Disease
+PT0600,57,Male,Non-Anginal Pain,115,205,>120 mg/dl,ST-T Abnormality,139,Yes,2.3,Flat,0,Fixed Defect,No Disease
+PT0601,60,Male,Non-Anginal Pain,154,224,<=120 mg/dl,Normal,119,Yes,2.2,Flat,1,Fixed Defect,No Disease
+PT0602,45,Male,Typical Angina,150,175,<=120 mg/dl,ST-T Abnormality,139,No,0.6,Upsloping,3,Reversible Defect,No Disease
+PT0603,61,Male,Non-Anginal Pain,133,196,<=120 mg/dl,ST-T Abnormality,171,No,1.3,Downsloping,3,Reversible Defect,No Disease
+PT0604,66,Male,Typical Angina,132,283,<=120 mg/dl,Normal,178,No,0.9,Flat,0,Fixed Defect,No Disease
+PT0605,57,Female,Typical Angina,140,179,>120 mg/dl,ST-T Abnormality,171,No,2.1,Flat,0,Fixed Defect,No Disease
+PT0606,70,Male,Typical Angina,116,163,<=120 mg/dl,ST-T Abnormality,107,No,0.4,Downsloping,0,Reversible Defect,Heart Disease
+PT0607,47,Male,Asymptomatic,131,214,<=120 mg/dl,ST-T Abnormality,173,No,0.8,Flat,1,Fixed Defect,No Disease
+PT0608,42,Female,Non-Anginal Pain,94,285,<=120 mg/dl,ST-T Abnormality,106,Yes,0.7,Flat,1,Fixed Defect,No Disease
+PT0609,37,Female,Non-Anginal Pain,145,236,<=120 mg/dl,Normal,169,Yes,0.5,Downsloping,0,Fixed Defect,No Disease
+PT0610,67,Male,Non-Anginal Pain,104,222,<=120 mg/dl,ST-T Abnormality,140,Yes,2.4,Downsloping,3,Fixed Defect,Heart Disease
+PT0611,59,Male,Atypical Angina,156,249,<=120 mg/dl,ST-T Abnormality,165,Yes,0.2,Flat,1,Normal,No Disease
+PT0612,53,Male,Asymptomatic,125,156,<=120 mg/dl,Normal,118,No,0.2,Flat,2,Fixed Defect,Heart Disease
+PT0613,56,Male,Atypical Angina,127,272,<=120 mg/dl,ST-T Abnormality,175,No,0.9,Downsloping,0,Reversible Defect,No Disease
+PT0614,43,Male,Typical Angina,120,266,<=120 mg/dl,Normal,115,No,1.2,Upsloping,0,Fixed Defect,No Disease
+PT0615,76,Male,Typical Angina,126,225,>120 mg/dl,LV Hypertrophy,133,No,0.2,Downsloping,3,Fixed Defect,No Disease
+PT0616,55,Female,Non-Anginal Pain,155,299,<=120 mg/dl,ST-T Abnormality,126,No,0.5,Upsloping,1,Fixed Defect,No Disease
+PT0617,54,Male,Non-Anginal Pain,94,188,>120 mg/dl,Normal,108,No,3.2,Downsloping,2,Fixed Defect,No Disease
+PT0618,60,Male,Typical Angina,152,305,<=120 mg/dl,Normal,151,No,0.3,Flat,3,Fixed Defect,No Disease
+PT0619,58,Female,Typical Angina,136,255,<=120 mg/dl,ST-T Abnormality,190,No,1.2,Downsloping,1,Reversible Defect,Heart Disease
+PT0620,56,Female,Non-Anginal Pain,110,229,<=120 mg/dl,Normal,202,No,1.5,Flat,0,Normal,No Disease
+PT0621,46,Male,Typical Angina,112,245,<=120 mg/dl,Normal,151,No,0.7,Downsloping,0,Reversible Defect,No Disease
+PT0622,58,Male,Non-Anginal Pain,159,241,<=120 mg/dl,Normal,174,Yes,3.1,Flat,0,Fixed Defect,Heart Disease
+PT0623,70,Male,Asymptomatic,114,310,<=120 mg/dl,Normal,154,No,1.5,Flat,0,Reversible Defect,No Disease
+PT0624,66,Male,Typical Angina,111,191,<=120 mg/dl,Normal,160,No,0.7,Downsloping,0,Fixed Defect,No Disease
+PT0625,68,Male,Typical Angina,150,207,<=120 mg/dl,Normal,141,No,0.9,Flat,0,Fixed Defect,No Disease
+PT0626,49,Male,Non-Anginal Pain,136,300,<=120 mg/dl,Normal,153,No,1.3,Downsloping,0,Reversible Defect,No Disease
+PT0627,45,Male,Non-Anginal Pain,115,216,<=120 mg/dl,ST-T Abnormality,161,Yes,1.0,Flat,0,Fixed Defect,No Disease
+PT0628,52,Male,Atypical Angina,134,293,<=120 mg/dl,ST-T Abnormality,135,Yes,2.3,Downsloping,0,Reversible Defect,No Disease
+PT0629,54,Female,Asymptomatic,113,335,<=120 mg/dl,Normal,147,No,0.5,Flat,0,Fixed Defect,No Disease
+PT0630,63,Male,Typical Angina,149,226,<=120 mg/dl,Normal,147,No,0.4,Downsloping,0,Reversible Defect,No Disease
+PT0631,38,Male,Atypical Angina,149,282,<=120 mg/dl,ST-T Abnormality,168,No,0.3,Downsloping,1,Reversible Defect,No Disease
+PT0632,67,Male,Non-Anginal Pain,140,187,<=120 mg/dl,Normal,124,No,0.0,Flat,0,Reversible Defect,No Disease
+PT0633,52,Male,Non-Anginal Pain,137,286,<=120 mg/dl,Normal,147,No,0.0,Downsloping,0,Fixed Defect,No Disease
+PT0634,50,Male,Typical Angina,160,257,<=120 mg/dl,Normal,192,No,2.2,Downsloping,1,Fixed Defect,No Disease
+PT0635,44,Female,Non-Anginal Pain,130,271,<=120 mg/dl,ST-T Abnormality,175,No,1.2,Flat,2,Reversible Defect,No Disease
+PT0636,39,Male,Atypical Angina,110,213,<=120 mg/dl,ST-T Abnormality,180,No,1.2,Downsloping,0,Reversible Defect,No Disease
+PT0637,61,Male,Typical Angina,138,160,<=120 mg/dl,ST-T Abnormality,149,Yes,1.0,Flat,1,Reversible Defect,No Disease
+PT0638,54,Female,Typical Angina,166,273,<=120 mg/dl,ST-T Abnormality,156,No,2.1,Downsloping,3,Fixed Defect,No Disease
+PT0639,42,Female,Non-Anginal Pain,113,139,<=120 mg/dl,ST-T Abnormality,172,Yes,0.7,Flat,2,Reversible Defect,No Disease
+PT0640,42,Male,Typical Angina,124,230,<=120 mg/dl,Normal,184,No,2.2,Flat,0,Fixed Defect,No Disease
+PT0641,50,Female,Typical Angina,138,295,<=120 mg/dl,ST-T Abnormality,104,No,0.5,Flat,1,Fixed Defect,No Disease
+PT0642,69,Male,Typical Angina,130,256,<=120 mg/dl,Normal,118,Yes,2.9,Downsloping,0,Fixed Defect,No Disease
+PT0643,51,Female,Non-Anginal Pain,114,348,>120 mg/dl,ST-T Abnormality,179,Yes,1.3,Downsloping,0,Fixed Defect,No Disease
+PT0644,40,Male,Non-Anginal Pain,150,300,<=120 mg/dl,ST-T Abnormality,142,No,0.3,Downsloping,3,Reversible Defect,No Disease
+PT0645,51,Female,Non-Anginal Pain,170,212,<=120 mg/dl,ST-T Abnormality,133,No,0.9,Flat,0,Fixed Defect,No Disease
+PT0646,51,Male,Typical Angina,134,248,<=120 mg/dl,Normal,120,No,0.8,Upsloping,3,Reversible Defect,No Disease
+PT0647,29,Male,Atypical Angina,115,244,<=120 mg/dl,Normal,136,No,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0648,53,Male,Atypical Angina,104,164,<=120 mg/dl,ST-T Abnormality,116,Yes,1.0,Downsloping,4,Fixed Defect,Heart Disease
+PT0649,51,Female,Non-Anginal Pain,135,198,<=120 mg/dl,ST-T Abnormality,197,Yes,0.4,Flat,0,Fixed Defect,No Disease
+PT0650,60,Male,Non-Anginal Pain,149,217,>120 mg/dl,ST-T Abnormality,148,No,0.1,Flat,0,Fixed Defect,No Disease
+PT0651,70,Male,Typical Angina,139,141,<=120 mg/dl,Normal,147,No,3.3,Flat,1,Fixed Defect,No Disease
+PT0652,64,Male,Non-Anginal Pain,130,249,<=120 mg/dl,ST-T Abnormality,162,No,1.1,Flat,0,Reversible Defect,Heart Disease
+PT0653,51,Female,Typical Angina,120,234,>120 mg/dl,ST-T Abnormality,171,No,2.3,Downsloping,0,Reversible Defect,No Disease
+PT0654,44,Female,Atypical Angina,112,160,>120 mg/dl,ST-T Abnormality,170,Yes,1.2,Downsloping,2,Fixed Defect,No Disease
+PT0655,77,Male,Typical Angina,145,268,<=120 mg/dl,ST-T Abnormality,173,Yes,0.5,Downsloping,0,Fixed Defect,No Disease
+PT0656,54,Male,Typical Angina,146,284,>120 mg/dl,ST-T Abnormality,134,No,0.8,Downsloping,2,Fixed Defect,No Disease
+PT0657,54,Male,Typical Angina,104,258,<=120 mg/dl,ST-T Abnormality,142,No,1.2,Flat,0,Reversible Defect,No Disease
+PT0658,53,Male,Atypical Angina,158,230,>120 mg/dl,ST-T Abnormality,166,No,3.5,Downsloping,0,Fixed Defect,No Disease
+PT0659,55,Male,Typical Angina,140,277,<=120 mg/dl,ST-T Abnormality,136,No,0.3,Downsloping,3,Normal,Heart Disease
+PT0660,52,Female,Non-Anginal Pain,154,282,<=120 mg/dl,Normal,148,Yes,2.3,Flat,0,Fixed Defect,No Disease
+PT0661,48,Male,Typical Angina,108,262,<=120 mg/dl,Normal,158,No,2.8,Downsloping,1,Reversible Defect,No Disease
+PT0662,49,Female,Typical Angina,107,204,<=120 mg/dl,ST-T Abnormality,167,No,1.2,Flat,1,Fixed Defect,No Disease
+PT0663,53,Male,Non-Anginal Pain,128,261,<=120 mg/dl,ST-T Abnormality,108,No,2.9,Downsloping,0,Fixed Defect,No Disease
+PT0664,49,Male,Typical Angina,139,309,<=120 mg/dl,ST-T Abnormality,165,Yes,0.6,Flat,2,Reversible Defect,Heart Disease
+PT0665,47,Male,Typical Angina,161,215,<=120 mg/dl,Normal,143,No,3.4,Downsloping,1,Reversible Defect,No Disease
+PT0666,54,Female,Non-Anginal Pain,143,356,<=120 mg/dl,Normal,165,Yes,1.3,Flat,0,Reversible Defect,No Disease
+PT0667,51,Female,Typical Angina,126,219,<=120 mg/dl,ST-T Abnormality,166,Yes,0.0,Flat,2,Fixed Defect,Heart Disease
+PT0668,67,Female,Typical Angina,113,248,<=120 mg/dl,ST-T Abnormality,185,Yes,2.6,Downsloping,0,Reversible Defect,No Disease
+PT0669,30,Female,Typical Angina,151,212,<=120 mg/dl,Normal,180,No,0.7,Downsloping,0,Reversible Defect,No Disease
+PT0670,63,Female,Asymptomatic,114,258,<=120 mg/dl,Normal,179,No,0.7,Flat,3,Reversible Defect,No Disease
+PT0671,65,Male,Non-Anginal Pain,158,156,>120 mg/dl,ST-T Abnormality,182,No,0.9,Flat,1,Reversible Defect,No Disease
+PT0672,35,Female,Non-Anginal Pain,126,218,<=120 mg/dl,Normal,155,No,0.2,Flat,2,Reversible Defect,No Disease
+PT0673,50,Female,Non-Anginal Pain,158,190,<=120 mg/dl,ST-T Abnormality,149,No,0.7,Downsloping,1,Fixed Defect,No Disease
+PT0674,50,Male,Typical Angina,142,254,<=120 mg/dl,Normal,169,No,2.0,Downsloping,2,Fixed Defect,No Disease
+PT0675,41,Male,Typical Angina,128,298,<=120 mg/dl,ST-T Abnormality,165,No,0.0,Downsloping,3,Reversible Defect,No Disease
+PT0676,46,Male,Non-Anginal Pain,122,280,<=120 mg/dl,ST-T Abnormality,141,Yes,0.4,Flat,0,Fixed Defect,No Disease
+PT0677,44,Female,Typical Angina,125,126,<=120 mg/dl,ST-T Abnormality,158,No,0.0,Downsloping,0,Fixed Defect,No Disease
+PT0678,69,Male,Typical Angina,138,353,<=120 mg/dl,Normal,148,No,0.6,Flat,0,Fixed Defect,No Disease
+PT0679,62,Female,Typical Angina,132,262,<=120 mg/dl,ST-T Abnormality,129,Yes,1.4,Flat,1,Reversible Defect,Heart Disease
+PT0680,65,Female,Typical Angina,120,206,<=120 mg/dl,Normal,178,Yes,1.8,Downsloping,0,Fixed Defect,No Disease
+PT0681,60,Male,Asymptomatic,128,255,<=120 mg/dl,Normal,150,Yes,3.2,Downsloping,0,Reversible Defect,Heart Disease
+PT0682,43,Female,Typical Angina,132,256,>120 mg/dl,LV Hypertrophy,196,Yes,1.0,Downsloping,0,Fixed Defect,No Disease
+PT0683,49,Male,Atypical Angina,94,212,<=120 mg/dl,ST-T Abnormality,111,Yes,0.3,Downsloping,3,Fixed Defect,No Disease
+PT0684,58,Male,Typical Angina,138,257,<=120 mg/dl,ST-T Abnormality,136,No,2.8,Downsloping,1,Fixed Defect,No Disease
+PT0685,43,Male,Asymptomatic,114,215,<=120 mg/dl,Normal,149,No,1.6,Downsloping,0,Fixed Defect,No Disease
+PT0686,60,Male,Typical Angina,111,225,<=120 mg/dl,Normal,175,No,0.9,Flat,0,Fixed Defect,No Disease
+PT0687,51,Female,Typical Angina,102,211,<=120 mg/dl,Normal,158,No,1.3,Flat,0,Fixed Defect,No Disease
+PT0688,50,Male,Non-Anginal Pain,100,172,<=120 mg/dl,ST-T Abnormality,156,No,2.8,Downsloping,0,Normal,No Disease
+PT0689,60,Male,Non-Anginal Pain,107,254,>120 mg/dl,ST-T Abnormality,123,No,1.4,Downsloping,0,Reversible Defect,No Disease
+PT0690,57,Male,Typical Angina,118,277,<=120 mg/dl,ST-T Abnormality,122,No,0.5,Flat,2,Normal,No Disease
+PT0691,50,Male,Typical Angina,164,273,<=120 mg/dl,ST-T Abnormality,156,No,1.4,Flat,4,Reversible Defect,No Disease
+PT0692,64,Female,Typical Angina,122,289,<=120 mg/dl,Normal,117,No,0.0,Flat,0,Fixed Defect,No Disease
+PT0693,44,Male,Typical Angina,134,263,<=120 mg/dl,Normal,136,Yes,0.5,Flat,0,Reversible Defect,No Disease
+PT0694,59,Female,Typical Angina,137,219,<=120 mg/dl,Normal,160,No,0.6,Downsloping,0,Fixed Defect,No Disease
+PT0695,59,Male,Atypical Angina,133,290,<=120 mg/dl,Normal,126,Yes,0.2,Flat,0,Reversible Defect,Heart Disease
+PT0696,51,Male,Typical Angina,129,176,<=120 mg/dl,Normal,185,No,0.0,Downsloping,0,Reversible Defect,No Disease
+PT0697,56,Female,Typical Angina,110,200,<=120 mg/dl,ST-T Abnormality,177,Yes,0.2,Flat,0,Reversible Defect,No Disease
+PT0698,42,Male,Non-Anginal Pain,155,196,<=120 mg/dl,Normal,112,Yes,1.2,Downsloping,0,Fixed Defect,No Disease
+PT0699,62,Female,Asymptomatic,161,303,<=120 mg/dl,ST-T Abnormality,127,No,1.8,Upsloping,1,Reversible Defect,No Disease
+PT0700,52,Male,Atypical Angina,102,296,<=120 mg/dl,Normal,96,Yes,4.9,Downsloping,1,Fixed Defect,No Disease
+PT0701,49,Male,Typical Angina,113,272,<=120 mg/dl,LV Hypertrophy,131,No,0.5,Downsloping,1,Normal,No Disease
+PT0702,63,Male,Typical Angina,126,302,<=120 mg/dl,ST-T Abnormality,166,Yes,1.0,Downsloping,0,Fixed Defect,No Disease
+PT0703,47,Male,Asymptomatic,114,201,<=120 mg/dl,ST-T Abnormality,139,Yes,3.0,Upsloping,2,Fixed Defect,No Disease
+PT0704,41,Male,Typical Angina,139,265,<=120 mg/dl,Normal,159,Yes,0.2,Flat,3,Fixed Defect,No Disease
+PT0705,39,Female,Typical Angina,118,240,<=120 mg/dl,ST-T Abnormality,113,No,1.4,Flat,0,Reversible Defect,No Disease
+PT0706,59,Female,Atypical Angina,167,291,<=120 mg/dl,ST-T Abnormality,167,No,1.5,Flat,0,Fixed Defect,No Disease
+PT0707,42,Female,Atypical Angina,151,241,<=120 mg/dl,Normal,136,Yes,0.1,Downsloping,0,Fixed Defect,No Disease
+PT0708,69,Female,Non-Anginal Pain,134,226,<=120 mg/dl,Normal,149,No,2.2,Downsloping,0,Normal,No Disease
+PT0709,35,Male,Typical Angina,148,275,<=120 mg/dl,Normal,146,No,1.8,Downsloping,0,Reversible Defect,No Disease
+PT0710,69,Male,Typical Angina,149,292,<=120 mg/dl,ST-T Abnormality,119,No,0.0,Downsloping,1,Fixed Defect,No Disease
+PT0711,55,Male,Asymptomatic,121,212,<=120 mg/dl,ST-T Abnormality,122,Yes,0.1,Flat,0,Fixed Defect,No Disease
+PT0712,53,Female,Typical Angina,117,243,<=120 mg/dl,ST-T Abnormality,171,No,0.1,Flat,0,Reversible Defect,No Disease
+PT0713,49,Male,Non-Anginal Pain,132,191,>120 mg/dl,Normal,158,No,0.4,Flat,0,Fixed Defect,No Disease
+PT0714,57,Male,Non-Anginal Pain,145,126,<=120 mg/dl,Normal,173,No,0.8,Downsloping,3,Fixed Defect,No Disease
+PT0715,53,Female,Atypical Angina,133,257,<=120 mg/dl,ST-T Abnormality,156,Yes,0.8,Downsloping,0,Fixed Defect,No Disease
+PT0716,63,Male,Typical Angina,104,278,>120 mg/dl,Normal,152,No,0.3,Flat,1,Reversible Defect,No Disease
+PT0717,55,Male,Typical Angina,117,260,<=120 mg/dl,ST-T Abnormality,109,No,2.7,Flat,0,Reversible Defect,No Disease
+PT0718,55,Female,Atypical Angina,129,145,<=120 mg/dl,ST-T Abnormality,142,No,0.5,Downsloping,0,Fixed Defect,No Disease
+PT0719,50,Male,Non-Anginal Pain,129,228,<=120 mg/dl,Normal,148,Yes,0.1,Downsloping,0,Fixed Defect,No Disease
+PT0720,53,Male,Asymptomatic,164,131,<=120 mg/dl,ST-T Abnormality,193,Yes,0.4,Downsloping,0,Fixed Defect,No Disease
+PT0721,56,Female,Typical Angina,107,318,>120 mg/dl,Normal,164,Yes,0.8,Flat,0,Reversible Defect,No Disease
+PT0722,38,Male,Typical Angina,139,190,<=120 mg/dl,ST-T Abnormality,184,No,0.6,Flat,0,Reversible Defect,No Disease
+PT0723,41,Male,Asymptomatic,156,312,<=120 mg/dl,Normal,162,Yes,0.4,Downsloping,0,Fixed Defect,No Disease
+PT0724,60,Male,Non-Anginal Pain,169,296,<=120 mg/dl,ST-T Abnormality,132,No,0.2,Downsloping,1,Fixed Defect,No Disease
+PT0725,55,Male,Non-Anginal Pain,124,200,<=120 mg/dl,Normal,151,No,1.9,Flat,0,Reversible Defect,No Disease
+PT0726,52,Male,Typical Angina,139,188,<=120 mg/dl,Normal,154,No,6.1,Downsloping,1,Reversible Defect,No Disease
+PT0727,54,Male,Atypical Angina,140,265,<=120 mg/dl,ST-T Abnormality,127,No,0.4,Downsloping,0,Reversible Defect,No Disease
+PT0728,57,Male,Non-Anginal Pain,134,203,<=120 mg/dl,Normal,140,Yes,0.5,Flat,1,Fixed Defect,No Disease
+PT0729,49,Female,Non-Anginal Pain,129,252,<=120 mg/dl,ST-T Abnormality,144,No,1.1,Flat,0,Reversible Defect,No Disease
+PT0730,46,Male,Typical Angina,138,221,<=120 mg/dl,Normal,185,No,1.4,Flat,1,Normal,Heart Disease
+PT0731,55,Male,Typical Angina,94,154,<=120 mg/dl,ST-T Abnormality,101,No,0.5,Flat,4,Fixed Defect,No Disease
+PT0732,45,Male,Atypical Angina,142,131,<=120 mg/dl,Normal,176,No,2.6,Downsloping,3,Fixed Defect,No Disease
+PT0733,57,Female,Typical Angina,133,258,<=120 mg/dl,ST-T Abnormality,127,No,0.9,Flat,0,Reversible Defect,No Disease
+PT0734,38,Male,Typical Angina,127,217,<=120 mg/dl,Normal,117,No,0.7,Downsloping,2,Normal,No Disease
+PT0735,63,Female,Asymptomatic,165,218,>120 mg/dl,Normal,176,No,1.1,Downsloping,0,Fixed Defect,No Disease
+PT0736,58,Female,Typical Angina,119,283,<=120 mg/dl,Normal,165,No,3.4,Flat,3,Fixed Defect,No Disease
+PT0737,56,Female,Non-Anginal Pain,124,308,<=120 mg/dl,ST-T Abnormality,177,Yes,1.7,Flat,0,Fixed Defect,No Disease
+PT0738,62,Male,Typical Angina,164,232,<=120 mg/dl,Normal,167,Yes,0.0,Downsloping,0,Reversible Defect,No Disease
+PT0739,68,Male,Non-Anginal Pain,116,229,>120 mg/dl,ST-T Abnormality,196,No,0.4,Downsloping,0,Fixed Defect,No Disease
+PT0740,63,Male,Asymptomatic,121,273,<=120 mg/dl,ST-T Abnormality,161,Yes,0.7,Downsloping,0,Fixed Defect,No Disease
+PT0741,37,Female,Typical Angina,128,176,<=120 mg/dl,Normal,145,Yes,0.4,Flat,1,Reversible Defect,No Disease
+PT0742,42,Male,Typical Angina,145,258,<=120 mg/dl,ST-T Abnormality,156,Yes,1.3,Flat,3,Normal,No Disease
+PT0743,48,Male,Typical Angina,134,275,>120 mg/dl,Normal,177,No,1.9,Downsloping,1,Reversible Defect,No Disease
+PT0744,54,Male,Typical Angina,109,282,<=120 mg/dl,Normal,131,No,1.4,Downsloping,1,Reversible Defect,No Disease
+PT0745,58,Female,Non-Anginal Pain,121,146,<=120 mg/dl,ST-T Abnormality,134,Yes,5.0,Flat,1,Reversible Defect,No Disease
+PT0746,47,Male,Non-Anginal Pain,120,207,>120 mg/dl,ST-T Abnormality,141,No,0.4,Downsloping,0,Reversible Defect,No Disease
+PT0747,55,Male,Typical Angina,129,201,<=120 mg/dl,ST-T Abnormality,100,No,2.3,Flat,0,Fixed Defect,No Disease
+PT0748,47,Male,Typical Angina,138,252,<=120 mg/dl,Normal,152,No,1.6,Downsloping,0,Fixed Defect,No Disease
+PT0749,48,Female,Typical Angina,138,271,<=120 mg/dl,Normal,105,No,0.5,Downsloping,0,Fixed Defect,No Disease
+PT0750,41,Female,Non-Anginal Pain,100,324,>120 mg/dl,Normal,150,Yes,1.5,Flat,0,Fixed Defect,No Disease
+PT0751,45,Male,Typical Angina,149,221,<=120 mg/dl,ST-T Abnormality,168,No,0.1,Downsloping,0,Fixed Defect,No Disease
+PT0752,41,Male,Atypical Angina,135,221,>120 mg/dl,ST-T Abnormality,138,No,1.7,Flat,0,Fixed Defect,No Disease
+PT0753,45,Male,Atypical Angina,154,306,<=120 mg/dl,ST-T Abnormality,187,No,0.8,Flat,0,Reversible Defect,No Disease
+PT0754,63,Male,Non-Anginal Pain,138,262,<=120 mg/dl,Normal,115,No,0.4,Flat,2,Fixed Defect,Heart Disease
+PT0755,45,Female,Typical Angina,149,312,>120 mg/dl,Normal,176,No,1.2,Flat,0,Fixed Defect,No Disease
+PT0756,77,Male,Non-Anginal Pain,138,262,<=120 mg/dl,Normal,164,No,1.1,Flat,0,Fixed Defect,No Disease
+PT0757,58,Male,Typical Angina,153,186,<=120 mg/dl,Normal,109,Yes,0.3,Downsloping,1,Fixed Defect,No Disease
+PT0758,55,Male,Typical Angina,139,177,<=120 mg/dl,Normal,202,No,0.0,Downsloping,0,Reversible Defect,No Disease
+PT0759,46,Male,Non-Anginal Pain,129,166,<=120 mg/dl,ST-T Abnormality,147,Yes,0.6,Flat,0,Fixed Defect,Heart Disease
+PT0760,60,Male,Non-Anginal Pain,169,281,<=120 mg/dl,ST-T Abnormality,128,No,0.9,Downsloping,0,Reversible Defect,No Disease
+PT0761,48,Female,Typical Angina,146,308,<=120 mg/dl,ST-T Abnormality,116,No,2.3,Downsloping,0,Fixed Defect,No Disease
+PT0762,55,Male,Typical Angina,140,343,<=120 mg/dl,Normal,143,No,2.9,Downsloping,0,Normal,No Disease
+PT0763,77,Female,Typical Angina,109,290,<=120 mg/dl,Normal,146,No,0.8,Downsloping,0,Fixed Defect,No Disease
+PT0764,53,Male,Typical Angina,109,307,<=120 mg/dl,ST-T Abnormality,151,Yes,1.5,Flat,0,Reversible Defect,No Disease
+PT0765,64,Male,Typical Angina,135,216,>120 mg/dl,Normal,142,Yes,0.6,Flat,1,Fixed Defect,No Disease
+PT0766,47,Male,Typical Angina,133,186,<=120 mg/dl,ST-T Abnormality,163,No,1.5,Downsloping,0,Normal,No Disease
+PT0767,53,Male,Typical Angina,120,291,<=120 mg/dl,Normal,140,No,0.3,Upsloping,0,Fixed Defect,No Disease
+PT0768,69,Male,Non-Anginal Pain,133,268,<=120 mg/dl,Normal,104,Yes,0.5,Upsloping,0,Reversible Defect,No Disease
+PT0769,48,Male,Atypical Angina,158,252,<=120 mg/dl,ST-T Abnormality,145,No,1.1,Flat,2,Reversible Defect,No Disease
+PT0770,70,Male,Non-Anginal Pain,142,267,<=120 mg/dl,Normal,94,No,0.0,Flat,0,Fixed Defect,Heart Disease
+PT0771,60,Female,Typical Angina,111,263,<=120 mg/dl,ST-T Abnormality,157,Yes,1.4,Flat,1,Fixed Defect,Heart Disease
+PT0772,48,Male,Asymptomatic,129,313,>120 mg/dl,ST-T Abnormality,126,No,2.0,Flat,1,Reversible Defect,No Disease
+PT0773,59,Male,Non-Anginal Pain,117,314,>120 mg/dl,Normal,152,Yes,0.6,Flat,0,Reversible Defect,No Disease
+PT0774,62,Female,Non-Anginal Pain,124,275,<=120 mg/dl,Normal,179,No,0.7,Downsloping,0,Reversible Defect,No Disease
+PT0775,59,Male,Non-Anginal Pain,123,290,>120 mg/dl,ST-T Abnormality,127,Yes,2.1,Downsloping,0,Reversible Defect,No Disease
+PT0776,39,Male,Asymptomatic,122,273,<=120 mg/dl,ST-T Abnormality,173,No,1.6,Flat,0,Reversible Defect,No Disease
+PT0777,47,Female,Atypical Angina,109,223,<=120 mg/dl,Normal,139,No,0.4,Upsloping,0,Fixed Defect,No Disease
+PT0778,51,Male,Typical Angina,128,286,>120 mg/dl,ST-T Abnormality,189,No,0.4,Flat,0,Reversible Defect,No Disease
+PT0779,53,Female,Atypical Angina,121,174,<=120 mg/dl,Normal,140,No,1.2,Flat,0,Reversible Defect,No Disease
+PT0780,59,Female,Non-Anginal Pain,94,301,<=120 mg/dl,Normal,129,No,0.9,Flat,0,Normal,No Disease
+PT0781,55,Female,Non-Anginal Pain,165,184,<=120 mg/dl,Normal,164,No,0.2,Flat,2,Normal,No Disease
+PT0782,41,Male,Atypical Angina,149,261,<=120 mg/dl,Normal,138,No,0.4,Downsloping,0,Reversible Defect,No Disease
+PT0783,57,Male,Typical Angina,124,203,<=120 mg/dl,Normal,129,Yes,2.5,Downsloping,3,Fixed Defect,No Disease
+PT0784,59,Female,Typical Angina,131,275,<=120 mg/dl,LV Hypertrophy,138,No,1.3,Flat,3,Reversible Defect,No Disease
+PT0785,59,Male,Asymptomatic,111,245,>120 mg/dl,Normal,147,No,4.7,Flat,3,Fixed Defect,Heart Disease
+PT0786,63,Male,Atypical Angina,159,164,<=120 mg/dl,Normal,179,No,1.6,Downsloping,2,Fixed Defect,No Disease
+PT0787,61,Female,Atypical Angina,163,268,<=120 mg/dl,Normal,104,No,3.1,Downsloping,0,Fixed Defect,No Disease
+PT0788,58,Male,Typical Angina,133,216,<=120 mg/dl,ST-T Abnormality,149,No,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0789,53,Male,Typical Angina,148,292,<=120 mg/dl,ST-T Abnormality,163,No,1.6,Downsloping,0,Fixed Defect,No Disease
+PT0790,39,Male,Non-Anginal Pain,133,247,<=120 mg/dl,Normal,153,Yes,0.0,Flat,0,Fixed Defect,No Disease
+PT0791,57,Male,Non-Anginal Pain,108,267,<=120 mg/dl,Normal,179,No,1.2,Flat,2,Reversible Defect,No Disease
+PT0792,55,Male,Non-Anginal Pain,123,197,>120 mg/dl,Normal,147,No,0.7,Downsloping,4,Reversible Defect,No Disease
+PT0793,56,Male,Typical Angina,133,216,>120 mg/dl,Normal,144,Yes,0.5,Upsloping,0,Fixed Defect,No Disease
+PT0794,42,Male,Non-Anginal Pain,123,223,<=120 mg/dl,Normal,162,Yes,2.2,Downsloping,0,Fixed Defect,No Disease
+PT0795,44,Male,Typical Angina,127,291,>120 mg/dl,Normal,151,No,2.1,Downsloping,0,Fixed Defect,No Disease
+PT0796,63,Female,Non-Anginal Pain,129,334,<=120 mg/dl,Normal,140,Yes,0.0,Downsloping,0,Fixed Defect,Heart Disease
+PT0797,53,Male,Typical Angina,129,205,<=120 mg/dl,ST-T Abnormality,160,No,1.0,Upsloping,0,Fixed Defect,No Disease
+PT0798,60,Male,Typical Angina,131,302,<=120 mg/dl,Normal,133,Yes,0.5,Downsloping,0,Unknown,No Disease
+PT0799,54,Female,Non-Anginal Pain,112,134,<=120 mg/dl,ST-T Abnormality,134,No,0.6,Flat,2,Unknown,No Disease
+PT0800,54,Female,Asymptomatic,118,184,<=120 mg/dl,ST-T Abnormality,136,Yes,2.0,Flat,0,Fixed Defect,No Disease
+PT0801,62,Male,Typical Angina,109,197,<=120 mg/dl,ST-T Abnormality,180,Yes,0.4,Flat,2,Fixed Defect,No Disease
+PT0802,49,Male,Non-Anginal Pain,147,176,<=120 mg/dl,Normal,74,No,3.2,Downsloping,1,Reversible Defect,No Disease
+PT0803,54,Male,Typical Angina,95,164,>120 mg/dl,Normal,158,No,0.2,Downsloping,2,Fixed Defect,No Disease
+PT0804,49,Male,Typical Angina,150,268,<=120 mg/dl,Normal,149,No,1.2,Flat,0,Reversible Defect,No Disease
+PT0805,50,Female,Typical Angina,154,235,<=120 mg/dl,ST-T Abnormality,110,No,1.2,Flat,2,Reversible Defect,No Disease
+PT0806,51,Male,Typical Angina,125,266,<=120 mg/dl,Normal,156,No,0.3,Downsloping,1,Reversible Defect,No Disease
+PT0807,55,Female,Atypical Angina,94,282,<=120 mg/dl,ST-T Abnormality,159,No,0.4,Downsloping,0,Reversible Defect,No Disease
+PT0808,49,Male,Typical Angina,124,260,<=120 mg/dl,ST-T Abnormality,162,No,2.0,Downsloping,0,Fixed Defect,No Disease
+PT0809,65,Male,Atypical Angina,129,281,<=120 mg/dl,Normal,88,No,1.6,Flat,3,Fixed Defect,No Disease
+PT0810,45,Male,Asymptomatic,113,243,<=120 mg/dl,ST-T Abnormality,180,No,0.4,Flat,0,Fixed Defect,No Disease
+PT0811,52,Male,Typical Angina,122,185,<=120 mg/dl,Normal,132,No,0.8,Downsloping,0,Reversible Defect,No Disease
+PT0812,50,Female,Non-Anginal Pain,157,302,<=120 mg/dl,Normal,164,No,0.1,Flat,0,Reversible Defect,No Disease
+PT0813,67,Male,Typical Angina,142,216,<=120 mg/dl,Normal,166,Yes,0.3,Downsloping,1,Reversible Defect,No Disease
+PT0814,55,Male,Non-Anginal Pain,115,198,<=120 mg/dl,Normal,128,No,0.7,Downsloping,2,Fixed Defect,No Disease
+PT0815,63,Male,Typical Angina,103,237,<=120 mg/dl,ST-T Abnormality,164,No,0.1,Flat,0,Reversible Defect,No Disease
+PT0816,40,Male,Typical Angina,125,199,<=120 mg/dl,Normal,140,Yes,2.0,Flat,0,Fixed Defect,Heart Disease
+PT0817,56,Male,Typical Angina,127,225,<=120 mg/dl,Normal,101,Yes,1.4,Downsloping,3,Normal,No Disease
+PT0818,62,Male,Typical Angina,139,264,<=120 mg/dl,ST-T Abnormality,175,No,3.2,Flat,1,Reversible Defect,No Disease
+PT0819,54,Male,Typical Angina,121,265,<=120 mg/dl,ST-T Abnormality,131,Yes,1.3,Flat,2,Fixed Defect,No Disease
+PT0820,63,Female,Non-Anginal Pain,139,200,<=120 mg/dl,Normal,129,No,3.1,Downsloping,0,Reversible Defect,No Disease
+PT0821,49,Male,Non-Anginal Pain,163,221,<=120 mg/dl,ST-T Abnormality,139,Yes,0.9,Flat,0,Fixed Defect,No Disease
+PT0822,66,Male,Non-Anginal Pain,144,302,<=120 mg/dl,ST-T Abnormality,155,No,1.0,Downsloping,0,Reversible Defect,No Disease
+PT0823,74,Female,Non-Anginal Pain,130,272,<=120 mg/dl,Normal,147,No,4.1,Flat,1,Fixed Defect,No Disease
+PT0824,50,Female,Typical Angina,127,354,>120 mg/dl,Normal,161,No,1.1,Downsloping,0,Reversible Defect,No Disease
+PT0825,49,Female,Typical Angina,124,308,>120 mg/dl,Normal,118,Yes,0.0,Upsloping,0,Reversible Defect,No Disease
+PT0826,67,Male,Typical Angina,151,306,<=120 mg/dl,ST-T Abnormality,131,No,1.4,Upsloping,0,Reversible Defect,No Disease
+PT0827,68,Male,Typical Angina,120,174,<=120 mg/dl,ST-T Abnormality,146,No,2.6,Downsloping,0,Fixed Defect,No Disease
+PT0828,49,Male,Atypical Angina,131,286,<=120 mg/dl,ST-T Abnormality,192,No,1.7,Downsloping,2,Reversible Defect,No Disease
+PT0829,50,Male,Atypical Angina,131,244,>120 mg/dl,Normal,146,Yes,1.0,Flat,0,Fixed Defect,No Disease
+PT0830,51,Male,Typical Angina,122,218,>120 mg/dl,Normal,173,Yes,1.2,Flat,1,Fixed Defect,No Disease
+PT0831,41,Male,Typical Angina,107,255,<=120 mg/dl,Normal,149,No,5.1,Downsloping,3,Fixed Defect,No Disease
+PT0832,45,Male,Non-Anginal Pain,136,296,<=120 mg/dl,Normal,137,No,0.1,Flat,0,Reversible Defect,No Disease
+PT0833,44,Male,Non-Anginal Pain,129,273,<=120 mg/dl,ST-T Abnormality,143,No,1.2,Downsloping,1,Fixed Defect,No Disease
+PT0834,47,Male,Typical Angina,139,201,<=120 mg/dl,ST-T Abnormality,145,No,0.4,Downsloping,3,Reversible Defect,No Disease
+PT0835,53,Male,Non-Anginal Pain,121,285,<=120 mg/dl,Normal,162,Yes,1.1,Downsloping,3,Reversible Defect,No Disease
+PT0836,56,Female,Asymptomatic,151,213,<=120 mg/dl,Normal,180,No,1.0,Flat,0,Fixed Defect,No Disease
+PT0837,67,Male,Typical Angina,116,258,>120 mg/dl,Normal,157,No,0.2,Flat,0,Reversible Defect,No Disease
+PT0838,45,Male,Typical Angina,160,231,<=120 mg/dl,Normal,176,No,0.3,Downsloping,0,Normal,No Disease
+PT0839,62,Male,Atypical Angina,101,235,<=120 mg/dl,Normal,126,No,1.1,Flat,1,Reversible Defect,No Disease
+PT0840,52,Female,Asymptomatic,138,286,>120 mg/dl,Normal,139,No,0.2,Flat,1,Fixed Defect,No Disease
+PT0841,53,Female,Non-Anginal Pain,139,192,>120 mg/dl,Normal,132,No,0.3,Flat,1,Fixed Defect,No Disease
+PT0842,60,Male,Typical Angina,117,348,<=120 mg/dl,Normal,156,No,2.0,Flat,0,Fixed Defect,No Disease
+PT0843,43,Female,Typical Angina,138,152,<=120 mg/dl,Normal,140,No,0.4,Flat,0,Fixed Defect,No Disease
+PT0844,57,Male,Atypical Angina,152,215,<=120 mg/dl,Normal,165,No,0.7,Flat,1,Fixed Defect,No Disease
+PT0845,55,Female,Atypical Angina,94,266,<=120 mg/dl,ST-T Abnormality,127,No,3.1,Downsloping,0,Fixed Defect,No Disease
+PT0846,58,Male,Typical Angina,139,277,>120 mg/dl,Normal,149,No,0.3,Flat,1,Fixed Defect,No Disease
+PT0847,56,Male,Non-Anginal Pain,94,241,>120 mg/dl,ST-T Abnormality,164,Yes,0.5,Flat,0,Fixed Defect,No Disease
+PT0848,76,Male,Non-Anginal Pain,114,244,<=120 mg/dl,Normal,101,No,1.0,Flat,0,Fixed Defect,No Disease
+PT0849,48,Female,Non-Anginal Pain,158,268,<=120 mg/dl,Normal,197,No,1.5,Downsloping,0,Reversible Defect,No Disease
+PT0850,49,Female,Non-Anginal Pain,121,234,<=120 mg/dl,Normal,142,Yes,2.6,Flat,0,Fixed Defect,No Disease
+PT0851,48,Female,Non-Anginal Pain,111,319,>120 mg/dl,Normal,102,Yes,2.7,Downsloping,0,Reversible Defect,No Disease
+PT0852,49,Female,Typical Angina,127,290,<=120 mg/dl,ST-T Abnormality,152,No,1.6,Downsloping,0,Reversible Defect,No Disease
+PT0853,48,Male,Atypical Angina,166,292,<=120 mg/dl,Normal,149,No,0.3,Flat,0,Reversible Defect,No Disease
+PT0854,64,Male,Typical Angina,99,196,<=120 mg/dl,ST-T Abnormality,147,No,0.0,Flat,0,Reversible Defect,No Disease
+PT0855,66,Male,Non-Anginal Pain,113,242,<=120 mg/dl,ST-T Abnormality,171,No,0.5,Flat,0,Fixed Defect,No Disease
+PT0856,48,Male,Typical Angina,156,231,<=120 mg/dl,ST-T Abnormality,166,No,0.2,Downsloping,1,Reversible Defect,No Disease
+PT0857,46,Male,Non-Anginal Pain,162,194,<=120 mg/dl,ST-T Abnormality,155,Yes,1.4,Downsloping,0,Normal,No Disease
+PT0858,58,Male,Typical Angina,129,265,>120 mg/dl,ST-T Abnormality,159,Yes,1.2,Downsloping,1,Reversible Defect,No Disease
+PT0859,49,Female,Typical Angina,109,219,>120 mg/dl,Normal,146,No,0.0,Flat,1,Reversible Defect,Heart Disease
+PT0860,59,Male,Typical Angina,166,281,<=120 mg/dl,ST-T Abnormality,189,No,2.0,Downsloping,1,Fixed Defect,No Disease
+PT0861,55,Male,Typical Angina,158,191,<=120 mg/dl,Normal,114,No,0.3,Flat,3,Reversible Defect,No Disease
+PT0862,40,Male,Non-Anginal Pain,142,336,<=120 mg/dl,Normal,152,No,0.6,Upsloping,0,Normal,Heart Disease
+PT0863,67,Female,Non-Anginal Pain,117,200,<=120 mg/dl,Normal,150,No,1.2,Downsloping,1,Fixed Defect,No Disease
+PT0864,70,Male,Atypical Angina,130,258,<=120 mg/dl,ST-T Abnormality,167,Yes,0.6,Downsloping,3,Normal,No Disease
+PT0865,48,Male,Typical Angina,128,288,>120 mg/dl,ST-T Abnormality,129,No,0.6,Flat,2,Reversible Defect,No Disease
+PT0866,50,Male,Typical Angina,136,217,<=120 mg/dl,Normal,108,Yes,0.1,Flat,0,Reversible Defect,No Disease
+PT0867,56,Male,Typical Angina,155,291,<=120 mg/dl,ST-T Abnormality,152,Yes,0.6,Upsloping,0,Reversible Defect,No Disease
+PT0868,57,Male,Typical Angina,145,183,>120 mg/dl,Normal,155,Yes,1.6,Flat,0,Unknown,Heart Disease
+PT0869,59,Male,Non-Anginal Pain,112,322,>120 mg/dl,Normal,183,No,2.7,Flat,1,Fixed Defect,No Disease
+PT0870,72,Female,Typical Angina,154,247,<=120 mg/dl,Normal,119,No,0.6,Downsloping,1,Reversible Defect,No Disease
+PT0871,52,Male,Typical Angina,136,215,<=120 mg/dl,Normal,175,No,0.6,Downsloping,0,Fixed Defect,No Disease
+PT0872,46,Female,Typical Angina,142,231,<=120 mg/dl,Normal,202,No,1.3,Downsloping,0,Reversible Defect,No Disease
+PT0873,41,Male,Typical Angina,155,289,<=120 mg/dl,ST-T Abnormality,140,No,3.1,Downsloping,1,Fixed Defect,No Disease
+PT0874,47,Male,Atypical Angina,112,216,<=120 mg/dl,ST-T Abnormality,119,No,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0875,53,Female,Atypical Angina,130,208,<=120 mg/dl,Normal,139,No,0.6,Downsloping,2,Fixed Defect,No Disease
+PT0876,70,Male,Typical Angina,121,235,>120 mg/dl,Normal,149,No,1.7,Downsloping,1,Reversible Defect,Heart Disease
+PT0877,49,Female,Typical Angina,104,185,<=120 mg/dl,ST-T Abnormality,161,Yes,1.0,Flat,0,Fixed Defect,No Disease
+PT0878,56,Male,Typical Angina,136,341,<=120 mg/dl,ST-T Abnormality,135,No,0.1,Downsloping,1,Fixed Defect,No Disease
+PT0879,53,Male,Typical Angina,173,217,<=120 mg/dl,Normal,184,No,1.1,Downsloping,0,Fixed Defect,No Disease
+PT0880,64,Male,Typical Angina,99,290,<=120 mg/dl,Normal,123,No,0.2,Downsloping,0,Fixed Defect,No Disease
+PT0881,76,Female,Asymptomatic,130,257,>120 mg/dl,ST-T Abnormality,108,Yes,0.8,Downsloping,3,Fixed Defect,No Disease
+PT0882,49,Male,Atypical Angina,141,195,<=120 mg/dl,ST-T Abnormality,174,No,0.8,Flat,2,Fixed Defect,Heart Disease
+PT0883,49,Male,Atypical Angina,133,246,<=120 mg/dl,Normal,96,No,2.3,Downsloping,0,Reversible Defect,No Disease
+PT0884,63,Female,Typical Angina,129,287,<=120 mg/dl,Normal,144,No,0.7,Flat,0,Fixed Defect,No Disease
+PT0885,60,Male,Typical Angina,108,237,<=120 mg/dl,ST-T Abnormality,202,Yes,0.4,Downsloping,0,Reversible Defect,Heart Disease
+PT0886,70,Female,Atypical Angina,134,309,<=120 mg/dl,Normal,148,Yes,0.3,Flat,0,Reversible Defect,No Disease
+PT0887,59,Male,Non-Anginal Pain,118,300,<=120 mg/dl,LV Hypertrophy,123,No,2.3,Upsloping,0,Fixed Defect,No Disease
+PT0888,50,Female,Non-Anginal Pain,94,294,<=120 mg/dl,Normal,147,No,0.2,Flat,0,Normal,No Disease
+PT0889,59,Male,Typical Angina,151,223,<=120 mg/dl,ST-T Abnormality,147,No,0.6,Downsloping,0,Reversible Defect,Heart Disease
+PT0890,63,Male,Atypical Angina,147,190,<=120 mg/dl,Normal,152,No,0.2,Flat,0,Fixed Defect,No Disease
+PT0891,61,Female,Typical Angina,131,215,>120 mg/dl,Normal,164,Yes,1.6,Downsloping,0,Fixed Defect,No Disease
+PT0892,58,Female,Non-Anginal Pain,134,257,>120 mg/dl,ST-T Abnormality,125,Yes,0.7,Flat,3,Normal,No Disease
+PT0893,63,Female,Non-Anginal Pain,149,275,<=120 mg/dl,Normal,187,Yes,0.5,Downsloping,1,Reversible Defect,No Disease
+PT0894,64,Male,Atypical Angina,134,134,<=120 mg/dl,ST-T Abnormality,154,No,0.5,Downsloping,0,Fixed Defect,No Disease
+PT0895,66,Female,Typical Angina,146,246,<=120 mg/dl,Normal,165,No,2.1,Flat,0,Reversible Defect,No Disease
+PT0896,59,Male,Atypical Angina,125,255,<=120 mg/dl,Normal,134,No,0.9,Flat,0,Reversible Defect,Heart Disease
+PT0897,52,Female,Typical Angina,153,232,<=120 mg/dl,Normal,178,Yes,1.4,Downsloping,0,Fixed Defect,No Disease
+PT0898,55,Female,Typical Angina,136,314,>120 mg/dl,ST-T Abnormality,143,Yes,2.5,Downsloping,0,Fixed Defect,No Disease
+PT0899,64,Male,Typical Angina,134,268,>120 mg/dl,Normal,155,No,2.6,Downsloping,2,Fixed Defect,No Disease
+PT0900,46,Female,Non-Anginal Pain,109,315,<=120 mg/dl,Normal,127,No,0.4,Flat,1,Fixed Defect,No Disease
+PT0901,57,Male,Typical Angina,135,235,<=120 mg/dl,Normal,126,No,3.4,Flat,1,Fixed Defect,No Disease
+PT0902,50,Male,Typical Angina,116,295,>120 mg/dl,ST-T Abnormality,164,No,0.0,Downsloping,0,Fixed Defect,No Disease
+PT0903,54,Male,Non-Anginal Pain,120,332,<=120 mg/dl,ST-T Abnormality,138,Yes,0.5,Flat,3,Fixed Defect,No Disease
+PT0904,65,Male,Typical Angina,117,315,<=120 mg/dl,Normal,129,No,2.5,Flat,3,Fixed Defect,No Disease
+PT0905,55,Male,Atypical Angina,112,190,<=120 mg/dl,Normal,134,Yes,0.4,Flat,0,Fixed Defect,No Disease
+PT0906,54,Female,Typical Angina,167,233,<=120 mg/dl,ST-T Abnormality,165,No,0.4,Downsloping,0,Reversible Defect,No Disease
+PT0907,41,Female,Typical Angina,153,229,<=120 mg/dl,Normal,134,Yes,0.4,Downsloping,0,Fixed Defect,No Disease
+PT0908,60,Female,Non-Anginal Pain,163,272,<=120 mg/dl,ST-T Abnormality,146,No,1.0,Flat,0,Reversible Defect,No Disease
+PT0909,59,Male,Typical Angina,110,282,<=120 mg/dl,ST-T Abnormality,149,Yes,0.6,Flat,1,Fixed Defect,Heart Disease
+PT0910,73,Female,Atypical Angina,132,203,<=120 mg/dl,ST-T Abnormality,104,No,1.4,Upsloping,0,Fixed Defect,No Disease
+PT0911,51,Male,Atypical Angina,109,250,<=120 mg/dl,Normal,115,No,2.5,Flat,0,Fixed Defect,Heart Disease
+PT0912,55,Male,Atypical Angina,119,141,<=120 mg/dl,ST-T Abnormality,156,No,1.2,Flat,0,Fixed Defect,No Disease
+PT0913,56,Male,Non-Anginal Pain,115,321,<=120 mg/dl,ST-T Abnormality,132,No,0.3,Downsloping,0,Fixed Defect,No Disease
+PT0914,68,Male,Typical Angina,152,220,<=120 mg/dl,ST-T Abnormality,173,No,3.0,Flat,2,Reversible Defect,Heart Disease
+PT0915,53,Female,Typical Angina,124,249,>120 mg/dl,Normal,171,No,0.3,Flat,0,Reversible Defect,No Disease
+PT0916,56,Male,Non-Anginal Pain,149,230,<=120 mg/dl,Normal,165,Yes,0.2,Downsloping,1,Normal,No Disease
+PT0917,59,Male,Atypical Angina,141,306,<=120 mg/dl,Normal,190,No,0.1,Flat,0,Fixed Defect,No Disease
+PT0918,55,Female,Non-Anginal Pain,170,126,>120 mg/dl,ST-T Abnormality,147,Yes,0.9,Downsloping,0,Fixed Defect,No Disease
+PT0919,49,Female,Non-Anginal Pain,105,246,<=120 mg/dl,ST-T Abnormality,163,Yes,0.1,Flat,0,Fixed Defect,No Disease
+PT0920,55,Male,Non-Anginal Pain,152,241,<=120 mg/dl,Normal,135,No,0.2,Flat,1,Fixed Defect,Heart Disease
+PT0921,63,Male,Atypical Angina,150,223,<=120 mg/dl,Normal,202,Yes,0.4,Downsloping,0,Fixed Defect,No Disease
+PT0922,44,Male,Typical Angina,114,336,<=120 mg/dl,Normal,194,No,0.4,Downsloping,0,Fixed Defect,No Disease
+PT0923,55,Male,Non-Anginal Pain,148,200,<=120 mg/dl,ST-T Abnormality,149,No,1.0,Flat,0,Fixed Defect,No Disease
+PT0924,47,Male,Typical Angina,136,287,>120 mg/dl,ST-T Abnormality,157,No,1.9,Downsloping,0,Fixed Defect,No Disease
+PT0925,64,Male,Typical Angina,127,265,<=120 mg/dl,Normal,180,Yes,1.6,Downsloping,3,Fixed Defect,Heart Disease
+PT0926,40,Male,Non-Anginal Pain,116,312,<=120 mg/dl,Normal,145,No,0.3,Flat,0,Fixed Defect,No Disease
+PT0927,48,Female,Non-Anginal Pain,118,212,>120 mg/dl,Normal,133,No,0.3,Flat,0,Reversible Defect,No Disease
+PT0928,57,Male,Typical Angina,165,208,<=120 mg/dl,ST-T Abnormality,169,No,3.7,Downsloping,0,Fixed Defect,Heart Disease
+PT0929,68,Male,Typical Angina,131,303,<=120 mg/dl,ST-T Abnormality,150,Yes,0.0,Flat,2,Reversible Defect,No Disease
+PT0930,53,Male,Typical Angina,144,269,<=120 mg/dl,ST-T Abnormality,153,No,2.3,Downsloping,0,Reversible Defect,No Disease
+PT0931,49,Male,Non-Anginal Pain,117,166,<=120 mg/dl,Normal,129,Yes,0.2,Downsloping,1,Reversible Defect,No Disease
+PT0932,70,Male,Non-Anginal Pain,117,218,<=120 mg/dl,ST-T Abnormality,109,Yes,3.2,Downsloping,2,Reversible Defect,Heart Disease
+PT0933,40,Male,Typical Angina,149,267,<=120 mg/dl,Normal,154,No,0.5,Flat,0,Reversible Defect,No Disease
+PT0934,34,Male,Typical Angina,108,290,<=120 mg/dl,ST-T Abnormality,169,Yes,0.6,Flat,0,Reversible Defect,No Disease
+PT0935,57,Male,Non-Anginal Pain,123,211,<=120 mg/dl,Normal,143,Yes,1.4,Downsloping,0,Fixed Defect,No Disease
+PT0936,49,Male,Typical Angina,131,126,<=120 mg/dl,ST-T Abnormality,182,No,1.0,Flat,2,Fixed Defect,No Disease
+PT0937,44,Female,Atypical Angina,132,274,<=120 mg/dl,ST-T Abnormality,132,No,0.4,Flat,0,Reversible Defect,No Disease
+PT0938,60,Male,Asymptomatic,127,183,<=120 mg/dl,ST-T Abnormality,124,No,0.9,Flat,0,Reversible Defect,No Disease
+PT0939,56,Female,Typical Angina,137,142,<=120 mg/dl,ST-T Abnormality,147,No,1.4,Upsloping,1,Reversible Defect,No Disease
+PT0940,48,Male,Non-Anginal Pain,142,126,<=120 mg/dl,Normal,147,No,0.0,Downsloping,0,Reversible Defect,No Disease
+PT0941,42,Male,Typical Angina,143,289,>120 mg/dl,Normal,166,No,0.0,Flat,0,Reversible Defect,No Disease
+PT0942,61,Male,Typical Angina,114,253,<=120 mg/dl,ST-T Abnormality,131,No,0.7,Downsloping,0,Reversible Defect,No Disease
+PT0943,59,Male,Non-Anginal Pain,126,235,<=120 mg/dl,Normal,180,Yes,0.2,Flat,0,Reversible Defect,No Disease
+PT0944,53,Male,Typical Angina,151,319,<=120 mg/dl,Normal,194,No,1.2,Downsloping,0,Fixed Defect,No Disease
+PT0945,70,Male,Asymptomatic,146,280,<=120 mg/dl,Normal,148,Yes,0.3,Flat,0,Reversible Defect,No Disease
+PT0946,44,Male,Atypical Angina,107,331,<=120 mg/dl,ST-T Abnormality,177,No,0.6,Downsloping,2,Reversible Defect,No Disease
+PT0947,40,Male,Typical Angina,136,174,<=120 mg/dl,Normal,124,No,0.2,Downsloping,0,Reversible Defect,No Disease
+PT0948,47,Female,Typical Angina,97,245,>120 mg/dl,Normal,173,Yes,0.9,Flat,2,Reversible Defect,No Disease
+PT0949,53,Female,Typical Angina,131,162,<=120 mg/dl,Normal,173,No,0.1,Downsloping,1,Fixed Defect,No Disease
+PT0950,56,Male,Typical Angina,163,235,<=120 mg/dl,Normal,168,No,0.0,Flat,0,Normal,No Disease
+PT0951,51,Male,Typical Angina,114,234,<=120 mg/dl,ST-T Abnormality,148,No,0.1,Downsloping,1,Reversible Defect,No Disease
+PT0952,57,Female,Typical Angina,116,279,<=120 mg/dl,LV Hypertrophy,81,No,3.4,Downsloping,0,Fixed Defect,No Disease
+PT0953,42,Female,Typical Angina,143,249,<=120 mg/dl,ST-T Abnormality,134,Yes,0.2,Downsloping,4,Fixed Defect,No Disease
+PT0954,66,Female,Non-Anginal Pain,104,279,<=120 mg/dl,Normal,134,Yes,1.4,Downsloping,2,Fixed Defect,No Disease
+PT0955,53,Male,Non-Anginal Pain,120,283,>120 mg/dl,ST-T Abnormality,126,No,0.1,Flat,0,Reversible Defect,No Disease
+PT0956,64,Male,Non-Anginal Pain,141,359,<=120 mg/dl,ST-T Abnormality,151,No,0.1,Flat,0,Reversible Defect,No Disease
+PT0957,57,Male,Typical Angina,120,230,<=120 mg/dl,Normal,139,No,0.8,Flat,0,Reversible Defect,No Disease
+PT0958,58,Female,Typical Angina,126,198,<=120 mg/dl,ST-T Abnormality,130,No,0.7,Flat,0,Reversible Defect,No Disease
+PT0959,59,Male,Non-Anginal Pain,143,259,<=120 mg/dl,ST-T Abnormality,124,No,3.3,Downsloping,0,Fixed Defect,No Disease
+PT0960,58,Female,Atypical Angina,138,205,<=120 mg/dl,ST-T Abnormality,132,No,3.2,Flat,0,Fixed Defect,No Disease
+PT0961,59,Female,Typical Angina,135,324,<=120 mg/dl,ST-T Abnormality,174,No,1.7,Downsloping,1,Unknown,No Disease
+PT0962,65,Male,Non-Anginal Pain,125,232,<=120 mg/dl,Normal,133,No,1.0,Flat,0,Reversible Defect,No Disease
+PT0963,55,Female,Non-Anginal Pain,137,217,<=120 mg/dl,Normal,137,No,0.7,Flat,2,Fixed Defect,No Disease
+PT0964,60,Female,Atypical Angina,128,222,<=120 mg/dl,ST-T Abnormality,138,Yes,0.5,Downsloping,2,Reversible Defect,No Disease
+PT0965,53,Female,Typical Angina,138,284,<=120 mg/dl,Normal,156,No,3.2,Flat,0,Fixed Defect,No Disease
+PT0966,66,Female,Non-Anginal Pain,122,238,>120 mg/dl,Normal,159,Yes,1.0,Downsloping,2,Fixed Defect,No Disease
+PT0967,47,Female,Atypical Angina,127,213,<=120 mg/dl,ST-T Abnormality,78,Yes,1.0,Flat,0,Reversible Defect,No Disease
+PT0968,70,Male,Non-Anginal Pain,114,333,<=120 mg/dl,ST-T Abnormality,172,No,0.3,Downsloping,0,Normal,No Disease
+PT0969,53,Male,Non-Anginal Pain,130,202,>120 mg/dl,Normal,182,No,0.1,Upsloping,1,Reversible Defect,No Disease
+PT0970,41,Male,Non-Anginal Pain,117,248,<=120 mg/dl,ST-T Abnormality,124,Yes,3.2,Flat,0,Normal,No Disease
+PT0971,55,Male,Atypical Angina,112,280,<=120 mg/dl,ST-T Abnormality,126,Yes,0.4,Downsloping,0,Normal,No Disease
+PT0972,47,Female,Typical Angina,135,162,<=120 mg/dl,ST-T Abnormality,138,Yes,0.6,Downsloping,2,Fixed Defect,No Disease
+PT0973,61,Male,Non-Anginal Pain,134,271,<=120 mg/dl,Normal,131,No,0.1,Flat,3,Normal,Heart Disease
+PT0974,48,Male,Atypical Angina,144,192,<=120 mg/dl,Normal,154,Yes,2.0,Flat,1,Reversible Defect,No Disease
+PT0975,49,Female,Non-Anginal Pain,123,289,<=120 mg/dl,Normal,104,No,0.0,Downsloping,1,Fixed Defect,No Disease
+PT0976,36,Male,Typical Angina,137,196,<=120 mg/dl,Normal,123,Yes,2.0,Flat,0,Normal,No Disease
+PT0977,49,Female,Typical Angina,140,283,<=120 mg/dl,Normal,184,Yes,0.2,Downsloping,0,Normal,No Disease
+PT0978,32,Male,Non-Anginal Pain,138,304,<=120 mg/dl,Normal,127,No,2.4,Downsloping,1,Fixed Defect,No Disease
+PT0979,39,Male,Non-Anginal Pain,116,291,<=120 mg/dl,Normal,177,Yes,1.4,Flat,0,Reversible Defect,No Disease
+PT0980,60,Male,Non-Anginal Pain,133,260,<=120 mg/dl,ST-T Abnormality,157,No,0.2,Flat,0,Fixed Defect,No Disease
+PT0981,61,Male,Non-Anginal Pain,137,234,<=120 mg/dl,Normal,107,Yes,0.9,Downsloping,0,Fixed Defect,Heart Disease
+PT0982,57,Male,Atypical Angina,131,217,<=120 mg/dl,ST-T Abnormality,163,No,0.4,Flat,1,Reversible Defect,No Disease
+PT0983,45,Male,Non-Anginal Pain,95,323,<=120 mg/dl,ST-T Abnormality,146,Yes,0.2,Downsloping,0,Fixed Defect,Heart Disease
+PT0984,53,Female,Non-Anginal Pain,133,210,<=120 mg/dl,Normal,138,No,2.2,Upsloping,1,Fixed Defect,No Disease
+PT0985,53,Female,Atypical Angina,168,193,<=120 mg/dl,ST-T Abnormality,154,Yes,0.6,Downsloping,0,Fixed Defect,Heart Disease
+PT0986,43,Male,Non-Anginal Pain,124,281,<=120 mg/dl,ST-T Abnormality,159,No,0.6,Flat,0,Reversible Defect,No Disease
+PT0987,67,Male,Typical Angina,118,205,<=120 mg/dl,Normal,165,No,0.2,Downsloping,0,Reversible Defect,No Disease
+PT0988,61,Male,Atypical Angina,137,197,<=120 mg/dl,ST-T Abnormality,176,No,0.5,Flat,0,Reversible Defect,No Disease
+PT0989,52,Male,Non-Anginal Pain,136,171,>120 mg/dl,Normal,158,Yes,2.3,Flat,2,Reversible Defect,No Disease
+PT0990,54,Male,Typical Angina,151,221,<=120 mg/dl,ST-T Abnormality,117,No,0.5,Downsloping,0,Fixed Defect,No Disease
+PT0991,55,Male,Typical Angina,109,242,<=120 mg/dl,Normal,138,No,3.3,Upsloping,0,Reversible Defect,No Disease
+PT0992,35,Female,Typical Angina,143,259,<=120 mg/dl,ST-T Abnormality,202,No,3.2,Flat,0,Fixed Defect,No Disease
+PT0993,51,Male,Typical Angina,141,296,<=120 mg/dl,Normal,165,Yes,0.2,Flat,0,Reversible Defect,No Disease
+PT0994,47,Male,Typical Angina,128,274,<=120 mg/dl,ST-T Abnormality,202,No,0.2,Flat,0,Fixed Defect,No Disease
+PT0995,44,Male,Typical Angina,136,237,<=120 mg/dl,Normal,181,No,2.2,Downsloping,0,Fixed Defect,No Disease
+PT0996,51,Female,Non-Anginal Pain,148,236,<=120 mg/dl,ST-T Abnormality,154,No,0.5,Downsloping,3,Reversible Defect,No Disease
+PT0997,70,Male,Atypical Angina,145,273,>120 mg/dl,ST-T Abnormality,155,No,0.0,Upsloping,1,Reversible Defect,No Disease
+PT0998,59,Female,Typical Angina,111,313,<=120 mg/dl,Normal,148,No,0.4,Downsloping,0,Normal,No Disease
+PT0999,48,Female,Typical Angina,144,253,<=120 mg/dl,ST-T Abnormality,109,No,1.0,Flat,0,Fixed Defect,No Disease
+PT1000,59,Female,Non-Anginal Pain,129,222,<=120 mg/dl,Normal,149,Yes,1.8,Downsloping,0,Fixed Defect,No Disease
+PT1001,66,Male,Typical Angina,132,195,>120 mg/dl,ST-T Abnormality,176,Yes,0.2,Flat,0,Reversible Defect,No Disease
+PT1002,62,Male,Non-Anginal Pain,132,171,<=120 mg/dl,Normal,135,No,0.1,Downsloping,1,Reversible Defect,No Disease
+PT1003,54,Female,Non-Anginal Pain,128,281,<=120 mg/dl,ST-T Abnormality,158,No,2.8,Flat,2,Normal,Heart Disease
+PT1004,48,Male,Non-Anginal Pain,151,277,>120 mg/dl,ST-T Abnormality,168,Yes,1.5,Flat,0,Reversible Defect,No Disease
+PT1005,60,Male,Typical Angina,129,277,<=120 mg/dl,Normal,128,No,1.0,Flat,2,Reversible Defect,No Disease
+PT1006,57,Male,Non-Anginal Pain,111,240,<=120 mg/dl,Normal,138,Yes,1.6,Flat,0,Fixed Defect,No Disease
+PT1007,62,Female,Typical Angina,124,320,<=120 mg/dl,Normal,125,No,0.6,Downsloping,0,Reversible Defect,No Disease
+PT1008,59,Male,Asymptomatic,134,221,<=120 mg/dl,ST-T Abnormality,130,No,1.6,Flat,0,Fixed Defect,No Disease
+PT1009,63,Male,Non-Anginal Pain,151,296,<=120 mg/dl,Normal,119,No,0.5,Downsloping,0,Reversible Defect,No Disease
+PT1010,49,Female,Typical Angina,141,244,<=120 mg/dl,ST-T Abnormality,128,Yes,0.3,Flat,2,Fixed Defect,No Disease
+PT1011,65,Female,Typical Angina,116,215,<=120 mg/dl,ST-T Abnormality,181,No,1.4,Downsloping,0,Fixed Defect,No Disease
+PT1012,55,Male,Typical Angina,173,277,<=120 mg/dl,Normal,127,No,0.6,Downsloping,0,Fixed Defect,No Disease
+PT1013,72,Male,Non-Anginal Pain,135,268,<=120 mg/dl,ST-T Abnormality,151,No,4.4,Downsloping,3,Fixed Defect,No Disease
+PT1014,47,Male,Typical Angina,152,265,<=120 mg/dl,Normal,137,Yes,0.5,Downsloping,2,Reversible Defect,No Disease
+PT1015,69,Male,Atypical Angina,128,251,<=120 mg/dl,Normal,176,Yes,2.8,Downsloping,1,Fixed Defect,No Disease
+PT1016,55,Male,Typical Angina,140,245,<=120 mg/dl,ST-T Abnormality,179,No,3.0,Flat,3,Fixed Defect,Heart Disease
+PT1017,48,Male,Non-Anginal Pain,145,371,<=120 mg/dl,Normal,168,No,0.3,Downsloping,0,Reversible Defect,No Disease
+PT1018,49,Female,Non-Anginal Pain,151,308,<=120 mg/dl,Normal,156,Yes,1.8,Flat,2,Fixed Defect,No Disease
+PT1019,51,Male,Non-Anginal Pain,148,284,<=120 mg/dl,ST-T Abnormality,143,No,0.6,Downsloping,1,Fixed Defect,Heart Disease
+PT1020,57,Male,Non-Anginal Pain,145,252,<=120 mg/dl,Normal,121,No,2.7,Flat,2,Reversible Defect,No Disease
+PT1021,58,Male,Typical Angina,125,299,<=120 mg/dl,ST-T Abnormality,193,No,0.7,Downsloping,2,Reversible Defect,Heart Disease
+PT1022,48,Male,Typical Angina,121,273,>120 mg/dl,ST-T Abnormality,131,Yes,1.5,Flat,0,Fixed Defect,No Disease
+PT1023,53,Male,Non-Anginal Pain,136,248,<=120 mg/dl,Normal,164,No,0.7,Flat,1,Fixed Defect,No Disease
+PT1024,73,Female,Typical Angina,146,231,<=120 mg/dl,Normal,173,Yes,0.3,Flat,0,Reversible Defect,No Disease
+PT1025,69,Male,Typical Angina,127,242,<=120 mg/dl,ST-T Abnormality,136,No,0.2,Downsloping,0,Fixed Defect,No Disease
